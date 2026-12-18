@@ -1,0 +1,2031 @@
+{
+ "url": "http://localhost:3000/",
+ "at": "2026-11-20T17:40:31.902Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.91,
+    0.45,
+    0.91,
+    0.6,
+    0.42,
+    0.64,
+    0.2,
+    0.29,
+    0.71,
+    0.51
+   ],
+   "motion": {
+    "elements": 6,
+    "css": 4,
+    "transitions": 1,
+    "scripted": 1,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8380,
+     "screens": 9.3,
+     "words": 425,
+     "img": 8,
+     "video": 1,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
+      "5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "chars": 30,
+     "lines": 2,
+     "size": 44,
+     "vw": 3.1,
+     "font": "Jost",
+     "weight": 500,
+     "tracking": 0.18,
+     "leading": 1.2,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.46,
+     "top": 616,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "lines": 2,
+     "size": 44,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "MEHENDI LAGWAO",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0.2,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.25,
+      "top": 19,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Jost",
+      "weight": 500,
+      "tracking": 0.18,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.46,
+      "top": 616,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Transforming tradition into elegance: bridal, portrait and party mehendi, drawn freehand in Delhi.",
+      "words": 13,
+      "chars": 98,
+      "lines": 3,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.5,
+      "top": 1015,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "10+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 1363,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 1363,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Daily",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1363,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Delhi",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1363,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Four ways to wear it",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 1654,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Every curve tells a story",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 3643,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 4523,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 5659,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kind words",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 6235,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Before you enquire",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 6917,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Planning a celebration?",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7591,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "MEHENDI LAGWAO",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0.2,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 8060,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 15,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 6,
+     "centered": 13,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.73,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.27,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      17,
+      19,
+      26,
+      30,
+      36,
+      44,
+      56,
+      80
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 18.9,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.3
+     },
+     "measureChars": 74,
+     "max": {
+      "size": 80,
+      "vw": 5.6,
+      "font": "Bodoni Moda",
+      "text": "Planning a celebration?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.11,
+     "centerShare": 0.63,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1e1612",
+       "top": 0,
+       "hsl": {
+        "h": 20,
+        "s": 0.25,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#140e0a",
+       "top": 0,
+       "hsl": {
+        "h": 24,
+        "s": 0.33,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#3a1612",
+       "top": 7447,
+       "hsl": {
+        "h": 6,
+        "s": 0.53,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5e554f",
+       "share": 0.4
+      },
+      {
+       "color": "#1e1612",
+       "share": 0.38
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.22
+      }
+     ],
+     "button": {
+      "bg": "#1e1612",
+      "hsl": {
+       "h": 20,
+       "s": 0.25,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 5,
+     "heroLabels": [
+      "Skip to content",
+      "ENQUIRE",
+      "ENQUIRE"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 1,
+     "hairlineSamples": [
+      "footer.site-footer 1440px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 114,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bodoni moda",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8380,
+    "margins": {
+     "left": 58,
+     "right": 58
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 0,
+      "height": 7963,
+      "words": 506,
+      "media": 9,
+      "middle": 0,
+      "heading": {
+       "text": "10+",
+       "size": 56,
+       "tag": "strong"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 69,
+      "textRight": 71,
+      "fullBleed": true,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 7963,
+      "height": 417,
+      "words": 35,
+      "media": 0,
+      "middle": 32,
+      "heading": {
+       "text": "Mehendi Lagwao",
+       "size": 30,
+       "tag": "p"
+      },
+      "left": 206,
+      "right": 206,
+      "textLeft": 206,
+      "textRight": 206,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "size": 44,
+      "top": 616,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 813,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 19,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.97,
+    0.66,
+    0.78,
+    0.77,
+    0.43,
+    0.26,
+    0.69,
+    0.64
+   ],
+   "motion": {
+    "elements": 6,
+    "css": 4,
+    "transitions": 1,
+    "scripted": 1,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7432,
+     "screens": 7.3,
+     "words": 419,
+     "img": 8,
+     "video": 1,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242-640.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp",
+      "5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "chars": 30,
+     "lines": 2,
+     "size": 31.4,
+     "vw": 4.1,
+     "font": "Jost",
+     "weight": 500,
+     "tracking": 0.18,
+     "leading": 1.2,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.61,
+     "top": 760,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "lines": 2,
+     "size": 31.4,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 31.4,
+      "vw": 4.1,
+      "font": "Jost",
+      "weight": 500,
+      "tracking": 0.18,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 760,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Transforming tradition into elegance: bridal, portrait and party mehendi, drawn freehand in Delhi.",
+      "words": 13,
+      "chars": 98,
+      "lines": 3,
+      "size": 28.4,
+      "vw": 3.7,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 1097,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "10+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 1332,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.25,
+      "top": 1332,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Daily",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.25,
+      "top": 1332,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Delhi",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 1436,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Four ways to wear it",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1627,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Every curve tells a story",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.68,
+      "top": 2864,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4318,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5044,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kind words",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5683,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Before you enquire",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 40.8,
+      "vw": 5.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6234,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Planning a celebration?",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 54.7,
+      "vw": 7.1,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6751,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 12,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.73,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.27,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      17,
+      18,
+      21,
+      22,
+      24,
+      28,
+      31,
+      41,
+      55
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17.5,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.3
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 54.7,
+      "vw": 7.1,
+      "font": "Bodoni Moda",
+      "text": "Planning a celebration?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.1,
+     "centerShare": 0.64,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1e1612",
+       "top": 1,
+       "hsl": {
+        "h": 20,
+        "s": 0.25,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#140e0a",
+       "top": 1,
+       "hsl": {
+        "h": 24,
+        "s": 0.33,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#3a1612",
+       "top": 6671,
+       "hsl": {
+        "h": 6,
+        "s": 0.53,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5e554f",
+       "share": 0.4
+      },
+      {
+       "color": "#1e1612",
+       "share": 0.39
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      }
+     ],
+     "button": {
+      "bg": "#1e1612",
+      "hsl": {
+       "h": 20,
+       "s": 0.25,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 5,
+     "heroLabels": [
+      "Skip to content",
+      "ENQUIRE",
+      "ENQUIRE"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 1,
+     "hairlineSamples": [
+      "footer.site-footer 768px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 69,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bodoni moda",
+     "bodoni moda fallback",
+     "jost",
+     "jost fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7432,
+    "margins": {
+     "left": 31,
+     "right": 31
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 1,
+      "height": 7029,
+      "words": 506,
+      "media": 9,
+      "middle": 0,
+      "heading": {
+       "text": "10+",
+       "size": 41,
+       "tag": "strong"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 33,
+      "textRight": 35,
+      "fullBleed": true,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 7030,
+      "height": 403,
+      "words": 35,
+      "media": 0,
+      "middle": 32,
+      "heading": null,
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "size": 31,
+      "top": 760,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 124,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 18,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.97,
+    0.72,
+    0.92,
+    0.97,
+    0.72,
+    0.6,
+    0.84,
+    0.61,
+    0.26,
+    0.42,
+    0.84,
+    0.71
+   ],
+   "motion": {
+    "elements": 6,
+    "css": 4,
+    "transitions": 1,
+    "scripted": 1,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 9836,
+     "screens": 11.7,
+     "words": 419,
+     "img": 8,
+     "video": 1,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242-640.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp",
+      "5bf15ad4-00cf-41aa-8ea3-7b24f46badc3-640.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "chars": 30,
+     "lines": 2,
+     "size": 22,
+     "vw": 5.6,
+     "font": "Jost",
+     "weight": 500,
+     "tracking": 0.12,
+     "leading": 1.2,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.85,
+     "top": 619,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BRIDAL AND CELEBRATION MEHENDI",
+     "words": 4,
+     "lines": 2,
+     "size": 22,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 500,
+      "tracking": 0.12,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 619,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Transforming tradition into elegance: bridal, portrait and party mehendi, drawn freehand in Delhi.",
+      "words": 13,
+      "chars": 98,
+      "lines": 4,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.35,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 917,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "10+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1167,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1260,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Daily",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1354,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Delhi",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1447,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Four ways to wear it",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1629,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Every curve tells a story",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3899,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4955,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6867,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Kind words",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7775,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Before you enquire",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8517,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Planning a celebration?",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9097,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 4,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 12,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.73,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.27,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      24,
+      32,
+      40
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.3
+     },
+     "measureChars": 37,
+     "max": {
+      "size": 40,
+      "vw": 10.3,
+      "font": "Bodoni Moda",
+      "text": "Planning a celebration?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.1,
+     "centerShare": 0.64,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1e1612",
+       "top": 1,
+       "hsl": {
+        "h": 20,
+        "s": 0.25,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#140e0a",
+       "top": 1,
+       "hsl": {
+        "h": 24,
+        "s": 0.33,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#f3f3f2",
+       "top": 1119,
+       "hsl": {
+        "h": 60,
+        "s": 0.04,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#3a1612",
+       "top": 9017,
+       "hsl": {
+        "h": 6,
+        "s": 0.53,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5e554f",
+       "share": 0.4
+      },
+      {
+       "color": "#1e1612",
+       "share": 0.39
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      }
+     ],
+     "button": {
+      "bg": "#1e1612",
+      "hsl": {
+       "h": 20,
+       "s": 0.25,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 5,
+     "heroLabels": [
+      "Skip to content",
+      "ENQUIRE",
+      "ENQUIRE"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 1,
+     "hairlineSamples": [
+      "footer.site-footer 390px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 69,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bodoni moda",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 9836,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 1,
+      "height": 9401,
+      "words": 506,
+      "media": 9,
+      "middle": 0,
+      "heading": {
+       "text": "10+",
+       "size": 32,
+       "tag": "strong"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": true,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 9402,
+      "height": 433,
+      "words": 35,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 21,
+      "right": 21,
+      "textLeft": 21,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BRIDAL AND CELEBRATION MEHENDI",
+      "size": 22,
+      "top": 619,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "hairline",
+   "width": 1440,
+   "message": "1 thin rule(s)/divider line(s): footer.site-footer 1440px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "10 different font sizes (13, 14, 17, 19, 26, 30, 36, 44, 56, 80).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Bricolage Grotesque and Bricolage Grotesque, but the page renders Jost, Bodoni Moda.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 6 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  },
+  {
+   "level": "WARN",
+   "id": "small-title",
+   "width": 768,
+   "message": "The h1 is 31px (\"BRIDAL AND CELEBRATION MEHENDI\").",
+   "fix": "Set the title at display size, or make the large text of the first screen the h1.",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

@@ -1,0 +1,1639 @@
+{
+ "url": "http://localhost:3000/services",
+ "at": "2026-11-20T16:37:06.753Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.2,
+    0.43,
+    0.37,
+    0.28,
+    0.29,
+    0.16
+   ],
+   "motion": {
+    "elements": 19,
+    "css": 18,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4666,
+     "screens": 5.2,
+     "words": 365,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242-640.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp",
+      "a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Our services",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 139.8,
+     "vw": 9.7,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.63,
+     "top": 252,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Our services",
+     "words": 2,
+     "lines": 1,
+     "size": 139.8,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Our services",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 252,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Choose your style",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 586,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Not sure which style?",
+      "words": 4,
+      "chars": 21,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 1695,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2515,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 2632,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Plan",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 2813,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 2988,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 3169,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask for a quote",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3575,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      26,
+      64,
+      140
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 14,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.2
+     },
+     "measureChars": 83,
+     "max": {
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "text": "Our services"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f1f2ef",
+       "top": 3547,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.68
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#f7941d",
+      "hsl": {
+       "h": 33,
+       "s": 0.93,
+       "l": 0.54
+      },
+      "fg": "#2a0f0a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Enquire",
+      "Enquire"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4666,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 4259,
+      "words": 216,
+      "media": 3,
+      "middle": 9889,
+      "heading": {
+       "text": "Our services",
+       "size": 140,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 40,
+      "textLeft": -9999,
+      "textRight": 55,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 4331,
+      "height": 335,
+      "words": 22,
+      "media": 0,
+      "middle": 154,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Our services",
+      "size": 140,
+      "top": 252,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 2
+     },
+     {
+      "x": 774,
+      "n": 2
+     },
+     {
+      "x": 845,
+      "n": 1
+     },
+     {
+      "x": 960,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 6,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.27,
+    "voidBox": {
+     "x": 0,
+     "y": 660,
+     "w": 1440,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.56,
+    0.5,
+    0.64,
+    0.43,
+    0.47,
+    0.35
+   ],
+   "motion": {
+    "elements": 15,
+    "css": 14,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5498,
+     "screens": 5.4,
+     "words": 358,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242-640.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp",
+      "a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Our services",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 82,
+     "vw": 10.7,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.62,
+     "top": 294,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Our services",
+     "words": 2,
+     "lines": 1,
+     "size": 82,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Our services",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 82,
+      "vw": 10.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.62,
+      "top": 294,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Choose your style",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 482,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Not sure which style?",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1584,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2899,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2960,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Plan",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3175,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3389,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3603,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask for a quote",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3958,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      23,
+      45,
+      82,
+      131
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 13.4,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.2
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "text": "Ask"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f1f2ef",
+       "top": 4467,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.67
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.13
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#f7941d",
+      "hsl": {
+       "h": 33,
+       "s": 0.93,
+       "l": 0.54
+      },
+      "fg": "#2a0f0a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Enquire"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5498,
+    "margins": {
+     "left": 23,
+     "right": 23
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 5088,
+      "words": 250,
+      "media": 5,
+      "middle": 9880,
+      "heading": {
+       "text": "Our services",
+       "size": 82,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 23,
+      "textLeft": -9999,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 5160,
+      "height": 338,
+      "words": 22,
+      "media": 0,
+      "middle": 24,
+      "heading": null,
+      "left": 23,
+      "right": 63,
+      "textLeft": 23,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Our services",
+      "size": 82,
+      "top": 294,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 23,
+      "n": 3
+     },
+     {
+      "x": 518,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 13,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.53,
+    0.89,
+    0.77,
+    0.64,
+    0.49,
+    0.44,
+    0.37
+   ],
+   "motion": {
+    "elements": 15,
+    "css": 14,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 5859,
+     "screens": 6.9,
+     "words": 358,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp",
+      "f673f0ff-d5f8-4544-ac77-59a50d657242-640.webp",
+      "624ab17b-8bde-4141-81b1-bfc7f26358fd-640.webp",
+      "789de465-f7d2-434a-b473-ffaa1e48bb15-640.webp",
+      "a6d1bd97-586c-4550-a075-5c2a8fc2882a-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Our services",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 52,
+     "vw": 13.3,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Our services",
+     "words": 2,
+     "lines": 1,
+     "size": 52,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Our services",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Choose your style",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 464,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Not sure which style?",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2358,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "How booking works",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3260,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3301,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Plan",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3455,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3608,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3762,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ask for a quote",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4057,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      33,
+      52,
+      66
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 13,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.2
+     },
+     "measureChars": 34,
+     "max": {
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "text": "Ask"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1e1b13",
+       "top": 634,
+       "hsl": {
+        "h": 44,
+        "s": 0.22,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#f7941d",
+       "top": 1030,
+       "hsl": {
+        "h": 33,
+        "s": 0.93,
+        "l": 0.54
+       }
+      },
+      {
+       "color": "#dfe6d2",
+       "top": 1426,
+       "hsl": {
+        "h": 81,
+        "s": 0.29,
+        "l": 0.86
+       }
+      },
+      {
+       "color": "#3a1610",
+       "top": 1822,
+       "hsl": {
+        "h": 9,
+        "s": 0.57,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#f1f2ef",
+       "top": 4518,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.67
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.13
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#f7941d",
+      "hsl": {
+       "h": 33,
+       "s": 0.93,
+       "l": 0.54
+      },
+      "fg": "#2a0f0a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Enquire"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.13
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 5859,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 5460,
+      "words": 250,
+      "media": 5,
+      "middle": 9884,
+      "heading": {
+       "text": "Our services",
+       "size": 52,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 20,
+      "textLeft": -9999,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 5532,
+      "height": 327,
+      "words": 22,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Our services",
+      "size": 52,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 13,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\desktop-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\desktop-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\tablet-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\mobile-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

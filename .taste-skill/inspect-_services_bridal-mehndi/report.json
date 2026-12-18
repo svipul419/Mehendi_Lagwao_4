@@ -1,0 +1,1851 @@
+{
+ "url": "http://localhost:3000/services/bridal-mehndi",
+ "at": "2026-11-20T16:37:39.116Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.22,
+    0.96,
+    0.5,
+    0.24,
+    0.33,
+    0.32,
+    0.28,
+    0.3,
+    0.16
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7754,
+     "screens": 8.6,
+     "words": 310,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+      "09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "chars": 14,
+     "lines": 2,
+     "size": 73,
+     "vw": 5.1,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.31,
+     "top": 669,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "lines": 2,
+     "size": 73,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Bridal mehendi",
+      "words": 2,
+      "chars": 14,
+      "lines": 2,
+      "size": 73,
+      "vw": 5.1,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 669,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Your story, in henna",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 2269,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What to expect",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3083,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Consult",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 3200,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Design",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 3375,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 3550,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 3724,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "lagwao.",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 4079,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Recent bridal work",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 4130,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Mehendi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 4218,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Questions brides ask",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 6083,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Check your date",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 6663,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      26,
+      64,
+      73,
+      140
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.1
+     },
+     "measureChars": 83,
+     "max": {
+      "size": 139.8,
+      "vw": 9.7,
+      "font": "Bricolage Grotesque",
+      "text": "Consult"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 72,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f2ef",
+       "top": 6635,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.83
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.15
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.02
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f7941d",
+      "hsl": {
+       "h": 33,
+       "s": 0.93,
+       "l": 0.54
+      },
+      "fg": "#2a0f0a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Enquire",
+      "Check your date"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.92
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7754,
+    "margins": {
+     "left": 40,
+     "right": 58
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 7347,
+      "words": 166,
+      "media": 5,
+      "middle": 9889,
+      "heading": {
+       "text": "Bridal mehendi",
+       "size": 73,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 61,
+      "textLeft": -9999,
+      "textRight": 61,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 7419,
+      "height": 335,
+      "words": 22,
+      "media": 0,
+      "middle": 154,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bridal mehendi",
+      "size": 73,
+      "top": 669,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 774,
+      "n": 2
+     },
+     {
+      "x": 40,
+      "n": 1
+     },
+     {
+      "x": 1075,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.12,
+    0.95,
+    0.66,
+    0.5,
+    0.48,
+    0.64,
+    0.57,
+    0.25,
+    0.41,
+    0.35
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 9424,
+     "screens": 9.2,
+     "words": 303,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+      "09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "chars": 14,
+     "lines": 2,
+     "size": 44,
+     "vw": 5.7,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.3,
+     "top": 635,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "lines": 2,
+     "size": 44,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Bridal mehendi",
+      "words": 2,
+      "chars": 14,
+      "lines": 2,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 635,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Your story, in henna",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2212,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What to expect",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3547,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Consult",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3608,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Design",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3822,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4036,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4223,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Recent bridal work",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 4578,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Mehendi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 4668,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "lagwao.",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.5,
+      "top": 7114,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Questions brides ask",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 7474,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Check your date",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 7885,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      23,
+      44,
+      45,
+      131
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17.9,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.1
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 130.6,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "text": "Consult"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 72,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f2ef",
+       "top": 8394,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.83
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.15
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.01
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f7941d",
+      "hsl": {
+       "h": 33,
+       "s": 0.93,
+       "l": 0.54
+      },
+      "fg": "#2a0f0a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Check your date"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.93
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 9424,
+    "margins": {
+     "left": 23,
+     "right": 23
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 9014,
+      "words": 166,
+      "media": 5,
+      "middle": 9880,
+      "heading": {
+       "text": "Bridal mehendi",
+       "size": 44,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 23,
+      "textLeft": -9999,
+      "textRight": 23,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 9086,
+      "height": 338,
+      "words": 22,
+      "media": 0,
+      "middle": 24,
+      "heading": null,
+      "left": 23,
+      "right": 63,
+      "textLeft": 23,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bridal mehendi",
+      "size": 44,
+      "top": 635,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 23,
+      "n": 1
+     },
+     {
+      "x": 579,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.53,
+    0.97,
+    0.73,
+    0.45,
+    0.55,
+    0.56,
+    0.54,
+    0.5,
+    0.37
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7433,
+     "screens": 8.8,
+     "words": 297,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f-640.webp",
+      "09063baf-3678-48b6-89a0-520b3ccc4350-640.webp",
+      "53b9d500-49d3-4eb4-baff-f0d303a5843e-640.webp",
+      "f65fa483-5cd9-4b82-b7bf-abc5c6a0141f-640.webp",
+      "c13e398a-2b72-4cf1-941d-070b2b6ec83f-640.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "chars": 14,
+     "lines": 2,
+     "size": 42.9,
+     "vw": 11,
+     "font": "Bricolage Grotesque",
+     "weight": 600,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.15,
+     "top": 101,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bridal mehendi",
+     "words": 2,
+     "lines": 2,
+     "size": 42.9,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Bridal mehendi",
+      "words": 2,
+      "chars": 14,
+      "lines": 2,
+      "size": 42.9,
+      "vw": 11,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 101,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Your story, in henna",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1852,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "What to expect",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2720,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Consult",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2762,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Design",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2915,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Confirm",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3069,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Celebrate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.055,
+      "leading": 0.85,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3222,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Recent bridal work",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 3518,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Mehendi",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 3585,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "lagwao.",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.53,
+      "top": 4933,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Questions brides ask",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 5218,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Check your date",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5631,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      33,
+      43,
+      66
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.1
+     },
+     "measureChars": 34,
+     "max": {
+      "size": 66.3,
+      "vw": 17,
+      "font": "Bricolage Grotesque",
+      "text": "Consult"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 72,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f2ef",
+       "top": 6092,
+       "hsl": {
+        "h": 80,
+        "s": 0.1,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3a1610",
+       "share": 0.83
+      },
+      {
+       "color": "#6b524b",
+       "share": 0.15
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      },
+      {
+       "color": "#2a0f0a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#3a1610",
+      "hsl": {
+       "h": 9,
+       "s": 0.57,
+       "l": 0.15
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.91
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque",
+     "bricolage grotesque fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 7433,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 72,
+      "height": 7034,
+      "words": 160,
+      "media": 5,
+      "middle": 9884,
+      "heading": {
+       "text": "Bridal mehendi",
+       "size": 43,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 20,
+      "textLeft": -9999,
+      "textRight": 21,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "footer.site-footer",
+      "tag": "footer",
+      "top": 7106,
+      "height": 327,
+      "words": 22,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bridal mehendi",
+      "size": 43,
+      "top": 101,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 1
+     },
+     {
+      "x": 200,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 40px on the left, 58px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "pinned-over-picture",
+   "width": 1440,
+   "message": "Pinned large text slides across pictures while the page scrolls: \"Bridal mehendi\" (screen 1, 100% over a picture)",
+   "fix": "Jurors read a pinned title crossing drawings or photographs as a collision. Keep the pictures in the column the title does not occupy, or unpin it.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "long-pin",
+   "width": 1440,
+   "message": "The same large text stays on screen for 3 screens in a row: \"Mehendi\"; \"lagwao.\"",
+   "fix": "A pinned element earns two screens, and something must change at each. Shorten the run or give every screen its own content."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\desktop-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\desktop-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\desktop-page-02.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\tablet-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\tablet-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\mobile-fold.jpg",
+   "pages": [
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\mobile-page-01.jpg",
+    "c:\\Users\\svipu\\code\\ML_website\\mehandi-lagwao\\.taste-skill\\inspect-_services_bridal-mehndi\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
