@@ -1,0 +1,1467 @@
+{
+  "exportedAt": "2026-12-18T14:56:56.901Z",
+  "settings": {
+    "businessName": "Mehendi Lagwao",
+    "tagline": "Contemporary Henna Artistry",
+    "phone": "+91 98185 00471",
+    "email": "info@mehandilagwao.com",
+    "whatsapp": "",
+    "location": "Delhi, India",
+    "hours": "9 AM – 8 PM, daily",
+    "instagram": "https://www.instagram.com/mehandi_lagwao",
+    "facebook": "https://www.facebook.com/mehandilagwaostudio",
+    "youtube": "https://www.youtube.com/@AmanGuptaArtistVlogger",
+    "footerText": "Rooted in tradition and elevated through artistry, we craft Mehandi experiences that become timeless memories of your most cherished celebrations.",
+    "nav": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "/portfolio"
+      },
+      {
+        "label": "Pricing & booking",
+        "href": "/pricing-and-booking"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      }
+    ],
+    "navCta": {
+      "label": "Enquire",
+      "href": "/contact"
+    }
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Home",
+      "publishedAt": "2026-11-23 04:49:38",
+      "content": {
+        "seo": {
+          "title": "Mehendi Lagwao | Contemporary Henna Artistry in Delhi",
+          "description": "Bridal, Arabic, party and contemporary mehandi in Delhi. Tailored designs, on-time artists and a simple enquiry-first booking process.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s0001",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "Bridal and celebration mehendi",
+              "text": "Transforming tradition into elegance: bridal, portrait and party mehendi, drawn freehand in Delhi.",
+              "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+              "imageAlt": "The artist applying mehendi by lamplight on a rooftop facing the illuminated Jama Masjid, Delhi",
+              "video": "/media/f058bf2a-ea27-41c6-8e2c-afb457e65931.mp4",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "chapters": [
+                {
+                  "video": "/media/02b72707-4d25-4358-aa75-1e41fdc77e11.mp4",
+                  "caption": "Drawn freehand, line by line"
+                },
+                {
+                  "video": "/media/f5b9c106-e8ca-4b9a-883b-158706ab8ebe.mp4",
+                  "caption": "For the bride, and the story she wants told"
+                }
+              ],
+              "secondaryLabel": "See the work",
+              "secondaryHref": "/portfolio"
+            }
+          },
+          {
+            "id": "s0002",
+            "type": "Stats",
+            "hidden": true,
+            "data": {
+              "items": [
+                {
+                  "value": "10+",
+                  "label": "Years of artistry"
+                },
+                {
+                  "value": "4",
+                  "label": "Signature services"
+                },
+                {
+                  "value": "Daily",
+                  "label": "9 AM – 8 PM"
+                },
+                {
+                  "value": "Delhi",
+                  "label": "Studio base"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0003",
+            "type": "ServiceGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Four ways to wear it",
+              "intro": "From a full bridal look to quick, elegant designs for every guest.",
+              "items": [
+                {
+                  "title": "Bridal Mehandi",
+                  "text": "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.",
+                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
+                  "imageAlt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
+                  "href": "/services/bridal-mehndi"
+                },
+                {
+                  "title": "Party & Events",
+                  "text": "Sangeet, mehndi nights, festivals and corporate celebrations — quick, elegant designs for every guest.",
+                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
+                  "imageAlt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
+                  "href": "/services/party-event-mehndi"
+                },
+                {
+                  "title": "Arabic Designs",
+                  "text": "Bold, flowing florals with graceful negative space. Striking on their own or paired with minimal jewellery.",
+                  "image": "/media/624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
+                  "imageAlt": "Woman showing both palms with bold Arabic-style floral mehendi",
+                  "href": "/contact?service=Arabic%20Designs"
+                },
+                {
+                  "title": "Contemporary Art",
+                  "text": "Minimal lines, geometric forms and modern placements for those who want something new.",
+                  "image": "/media/new/black-canvas-mandala.webp",
+                  "imageAlt": "Artist drawing a woman's portrait in mehendi on a palm",
+                  "href": "/contact?service=Contemporary%20Art",
+                  "alt": "Mandala painted in white on a black canvas"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0004",
+            "type": "TextImage",
+            "hidden": false,
+            "data": {
+              "heading": "Every curve tells a story",
+              "body": "Rooted in tradition and elevated through artistry, we craft Mehandi experiences that become timeless memories of your most cherished celebrations.\n\nOur signature is portrait and story mehendi: a face, a couple or your whole wedding day, drawn freehand on the palm.",
+              "quote": "Every curve tells a story, every detail holds meaning.",
+              "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+              "imageAlt": "Artist applying mehendi to a client seated on a sofa at home",
+              "imageSide": "left",
+              "ctaLabel": "Meet the artist",
+              "ctaHref": "/about"
+            }
+          },
+          {
+            "id": "s-wordscene",
+            "type": "WordScene",
+            "hidden": false,
+            "data": {
+              "heading": "Mehendi for",
+              "items": [
+                {
+                  "word": "the bride",
+                  "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+                  "imageAlt": "A bride holding up her hennaed hands"
+                },
+                {
+                  "word": "the sangeet",
+                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
+                  "imageAlt": "Guests having mehendi applied at a ceremony"
+                },
+                {
+                  "word": "Karva Chauth",
+                  "image": "/media/0d6664e6-f474-45c1-8f13-6908a430b1ff.webp",
+                  "imageAlt": "Twin mandala palms"
+                },
+                {
+                  "word": "Eid",
+                  "image": "/media/d74aba36-d8b6-4211-8391-193ac6343a4d.webp",
+                  "imageAlt": "Arabic floral mehendi"
+                },
+                {
+                  "word": "a portrait of you",
+                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
+                  "imageAlt": "A portrait drawn in mehendi on a palm"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0005",
+            "type": "PortfolioGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Selected work",
+              "intro": "Bridal, portrait, Arabic and party designs from recent bookings.",
+              "showFilters": "no",
+              "ctaLabel": "See the full gallery",
+              "ctaHref": "/portfolio",
+              "items": [
+                {
+                  "title": "Bride in red & gold",
+                  "category": "Bridal",
+                  "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+                  "alt": "Smiling bride in a red and gold saree holding up hands covered in detailed bridal mehendi",
+                  "video": "",
+                  "description": "Elbow-length bridal mehendi with fine fill-work, styled with a red Banarasi look."
+                },
+                {
+                  "title": "Full-sleeve bridal arm",
+                  "category": "Bridal",
+                  "image": "/media/new/bridal-arm-sleeve.webp",
+                  "alt": "Bridal mehendi covering a forearm in a full sleeve of pattern",
+                  "video": "/media/new/bridal-arm-sleeve.mp4",
+                  "description": "A full sleeve of bridal pattern, filmed close."
+                },
+                {
+                  "title": "Elephant palanquin, arm",
+                  "category": "Bridal",
+                  "image": "/media/new/palanquin-elephant-arm.webp",
+                  "alt": "Arm with an elephant and palanquin motif in mehendi",
+                  "video": "/media/new/palanquin-elephant-arm.mp4",
+                  "description": "A traditional elephant-and-palanquin motif, from the first line to the last."
+                },
+                {
+                  "title": "Chandelier, bridal hands",
+                  "category": "Bridal",
+                  "image": "/media/new/chandelier-bride.webp",
+                  "alt": "Bridal hands with mehendi raised under a chandelier",
+                  "video": "/media/new/chandelier-bride.mp4",
+                  "description": "Mehendi drying in candlelight, the hands turning under the chandelier."
+                },
+                {
+                  "title": "Wedding-story motif",
+                  "category": "Bridal",
+                  "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+                  "alt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
+                  "video": "",
+                  "description": "Figurative bridal mehendi that tells the couple's wedding story."
+                },
+                {
+                  "title": "Rooftop session, Old Delhi",
+                  "category": "Events",
+                  "image": "/media/ecdd50e2-f7da-48a6-80af-b7ea7cc9ad12.webp",
+                  "alt": "Artist applying mehendi to a client at a rooftop table with Jama Masjid lit up behind them",
+                  "video": "",
+                  "description": "An evening session with a view of Jama Masjid."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0006",
+            "type": "Steps",
+            "hidden": true,
+            "data": {
+              "heading": "How booking works",
+              "items": [
+                {
+                  "title": "Ask",
+                  "text": "Send an enquiry with your date, area and the style you love. It takes a minute."
+                },
+                {
+                  "title": "Plan",
+                  "text": "We call or message to agree the design, number of people, timing and travel."
+                },
+                {
+                  "title": "Confirm",
+                  "text": "Your slot is booked only once we have agreed the details together."
+                },
+                {
+                  "title": "Celebrate",
+                  "text": "We arrive on time with fresh paste and leave you aftercare tips for deep colour."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0007",
+            "type": "Testimonials",
+            "hidden": false,
+            "data": {
+              "heading": "Kind words",
+              "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+              "imageAlt": "A bride holding up her hennaed hands",
+              "items": [
+                {
+                  "quote": "The bridal Mehandi was absolutely stunning! Every detail was perfect.",
+                  "author": "Bride"
+                },
+                {
+                  "quote": "Professional, creative, and always on time. Their Arabic designs are exceptional.",
+                  "author": "Event Organizer"
+                },
+                {
+                  "quote": "I get my Mehandi done for every festival and celebration.",
+                  "author": "Festival Enthusiast"
+                },
+                {
+                  "quote": "Beautiful designs and flawless execution. Our events feel incomplete without their Mehandi artistry.",
+                  "author": "Event Organizer"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0008",
+            "type": "FAQ",
+            "hidden": true,
+            "data": {
+              "heading": "Before you enquire",
+              "items": [
+                {
+                  "q": "How far in advance should I book?",
+                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
+                },
+                {
+                  "q": "Do you travel to venues and homes?",
+                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
+                },
+                {
+                  "q": "Is submitting the form a confirmed booking?",
+                  "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
+                },
+                {
+                  "q": "How do I get the darkest colour?",
+                  "a": "Keep the paste on for as long as you can, avoid water for the first several hours, and keep your hands warm. We share full aftercare tips on the day."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0009",
+            "type": "CTA",
+            "hidden": false,
+            "data": {
+              "heading": "Planning a celebration?",
+              "text": "Tell us the date and the style you love.",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/about",
+      "title": "About",
+      "publishedAt": "2026-11-22 22:27:40",
+      "content": {
+        "seo": {
+          "title": "About Us | Mehendi Lagwao",
+          "description": "Over ten years of henna artistry rooted in tradition and elevated through craft, based in Delhi.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000a",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "The artist",
+              "text": "Over ten years at the cone, known for portrait and wedding-story mehendi drawn freehand.",
+              "image": "/media/ecdd50e2-f7da-48a6-80af-b7ea7cc9ad12.webp",
+              "imageAlt": "Artist applying mehendi to a client at a rooftop table with Jama Masjid lit up behind them",
+              "video": "",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "chapters": [],
+              "secondaryLabel": "See the work",
+              "secondaryHref": "/portfolio"
+            }
+          },
+          {
+            "id": "s000b",
+            "type": "TextImage",
+            "hidden": false,
+            "data": {
+              "heading": "Tradition, drawn by hand",
+              "body": "We combine time-honoured motifs with a modern eye for placement and balance.\n\n- A design conversation before every booking\n- Fresh, carefully prepared paste\n- Punctual, prepared artists\n- Aftercare guidance for deep, lasting colour\n\n[Draft copy — artist biography and team details to be supplied by the client]",
+              "quote": "Every curve tells a story, every detail holds meaning.",
+              "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
+              "imageAlt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
+              "imageSide": "right",
+              "ctaLabel": "",
+              "ctaHref": ""
+            }
+          },
+          {
+            "id": "s000c",
+            "type": "Stats",
+            "hidden": true,
+            "data": {
+              "items": [
+                {
+                  "value": "10+",
+                  "label": "Years of artistry"
+                },
+                {
+                  "value": "4",
+                  "label": "Signature services"
+                },
+                {
+                  "value": "Delhi",
+                  "label": "Studio base"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000d",
+            "type": "PortfolioGrid",
+            "hidden": false,
+            "data": {
+              "heading": "A few favourites",
+              "intro": "",
+              "showFilters": "no",
+              "ctaLabel": "View all work",
+              "ctaHref": "/portfolio",
+              "items": [
+                {
+                  "title": "Bride in red & gold",
+                  "category": "Bridal",
+                  "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+                  "alt": "Smiling bride in a red and gold saree holding up hands covered in detailed bridal mehendi",
+                  "video": "",
+                  "description": "Elbow-length bridal mehendi with fine fill-work, styled with a red Banarasi look."
+                },
+                {
+                  "title": "Mandala on black canvas",
+                  "category": "Contemporary",
+                  "image": "/media/new/black-canvas-mandala.webp",
+                  "alt": "Artist painting a white mandala on a black canvas outdoors",
+                  "video": "/media/new/black-canvas-mandala.mp4",
+                  "description": "Contemporary work, painted by hand on canvas."
+                },
+                {
+                  "title": "Portrait mehendi, in progress",
+                  "category": "Bridal",
+                  "image": "/media/new/hand-portrait-in-progress.webp",
+                  "alt": "A hand being decorated with fine mehendi line work",
+                  "video": "/media/new/hand-portrait-in-progress.mp4",
+                  "description": "Fine line work, one motif at a time."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000e",
+            "type": "CTA",
+            "hidden": false,
+            "data": {
+              "heading": "Let's design yours",
+              "text": "Share your date and ideas; we reply within working hours.",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/contact",
+      "title": "Contact",
+      "publishedAt": "2026-11-20 16:40:59",
+      "content": {
+        "seo": {
+          "title": "Contact & Book | Mehendi Lagwao",
+          "description": "Enquire about bridal, party, Arabic or contemporary mehandi in Delhi. Call +91 98185 00471 or send an enquiry.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000x",
+            "type": "ContactForm",
+            "hidden": false,
+            "data": {
+              "heading": "Book your appointment",
+              "text": "Book your appointment today for beautiful Mehandi designs. Send an enquiry and we will reply within working hours to discuss your design, availability and quote.",
+              "defaultService": "",
+              "showContactDetails": "yes",
+              "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+              "imageAlt": "Artist applying mehendi to a client seated on a sofa at home"
+            }
+          },
+          {
+            "id": "s000y",
+            "type": "FAQ",
+            "hidden": false,
+            "data": {
+              "heading": "Quick answers",
+              "items": [
+                {
+                  "q": "How far in advance should I book?",
+                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
+                },
+                {
+                  "q": "Do you travel to venues and homes?",
+                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
+                },
+                {
+                  "q": "Is submitting the form a confirmed booking?",
+                  "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/data-protection",
+      "title": "Data Protection",
+      "publishedAt": "2026-11-20 15:06:57",
+      "content": {
+        "seo": {
+          "title": "Data Protection | Mehendi Lagwao",
+          "description": "Data Protection for Mehendi Lagwao.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s0019",
+            "type": "RichText",
+            "hidden": false,
+            "data": {
+              "heading": "Data Protection",
+              "updated": "Pending client/legal approval",
+              "body": "## Content migration pending\nThe approved data protection text from the current mehandilagwao.com site will be migrated here and must be reviewed by the client or their legal advisor before launch.\n\n## Contact\nFor questions, email info@mehandilagwao.com or call +91 98185 00471."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/faq",
+      "title": "FAQ",
+      "publishedAt": "2026-11-22 22:27:40",
+      "content": {
+        "seo": {
+          "title": "Mehandi FAQ | Mehendi Lagwao",
+          "description": "Answers about booking, travel, colour, aftercare and our services.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s0014",
+            "type": "FAQ",
+            "hidden": false,
+            "data": {
+              "heading": "Frequently asked questions",
+              "items": [
+                {
+                  "q": "How far in advance should I book?",
+                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
+                },
+                {
+                  "q": "Do you travel to venues and homes?",
+                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
+                },
+                {
+                  "q": "Is submitting the form a confirmed booking?",
+                  "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
+                },
+                {
+                  "q": "How do I get the darkest colour?",
+                  "a": "Keep the paste on for as long as you can, avoid water for the first several hours, and keep your hands warm. We share full aftercare tips on the day."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0015",
+            "type": "FAQ",
+            "hidden": false,
+            "data": {
+              "heading": "Caring for your mehendi",
+              "items": [
+                {
+                  "q": "When should I remove the paste?",
+                  "a": "Leave it on as long as comfortable, ideally several hours, then scrape off — do not wash it off."
+                },
+                {
+                  "q": "Why is my colour light at first?",
+                  "a": "Natural henna starts orange and deepens over the next 24–48 hours."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0016",
+            "type": "CTA",
+            "hidden": false,
+            "data": {
+              "heading": "Still have a question?",
+              "text": "Call us or send an enquiry; we are happy to help.",
+              "ctaLabel": "Contact",
+              "ctaHref": "/contact",
+              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/portfolio",
+      "title": "Portfolio",
+      "publishedAt": "2026-11-22 22:27:40",
+      "content": {
+        "seo": {
+          "title": "Mehandi Portfolio | Bridal, Arabic, Events | Mehendi Lagwao",
+          "description": "Browse bridal, Arabic, event, traditional and contemporary mehandi designs.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000v",
+            "type": "PortfolioGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Our gallery",
+              "intro": "Browse by style. Found something you love? Enquire about a similar design.",
+              "showFilters": "yes",
+              "ctaLabel": "",
+              "ctaHref": "",
+              "items": [
+                {
+                  "title": "Bride in red & gold",
+                  "category": "Bridal",
+                  "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+                  "alt": "Smiling bride in a red and gold saree holding up hands covered in detailed bridal mehendi",
+                  "video": "",
+                  "description": "Elbow-length bridal mehendi with fine fill-work, styled with a red Banarasi look."
+                },
+                {
+                  "title": "Full-sleeve bridal arm",
+                  "category": "Bridal",
+                  "image": "/media/new/bridal-arm-sleeve.webp",
+                  "alt": "Bridal mehendi covering a forearm in a full sleeve of pattern",
+                  "video": "/media/new/bridal-arm-sleeve.mp4",
+                  "description": "A full sleeve of bridal pattern, filmed close."
+                },
+                {
+                  "title": "Elbow-length bridal arms",
+                  "category": "Bridal",
+                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
+                  "alt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
+                  "video": "",
+                  "description": "Full-coverage bridal mehendi with checks, florals and mandala bands."
+                },
+                {
+                  "title": "Bridal feet",
+                  "category": "Bridal",
+                  "image": "/media/6ca109e8-dd1a-4a79-8aa4-922a68403cb3.webp",
+                  "alt": "Bride's feet decorated with intricate mehendi and red nail polish",
+                  "video": "",
+                  "description": "Matching bridal feet with lattice work and floral borders."
+                },
+                {
+                  "title": "Wedding-story motif",
+                  "category": "Bridal",
+                  "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+                  "alt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
+                  "video": "",
+                  "description": "Figurative bridal mehendi that tells the couple's wedding story."
+                },
+                {
+                  "title": "Moon-motif bridal palms",
+                  "category": "Bridal",
+                  "image": "/media/d3c64b30-8464-4be5-ad32-ed7c2125c963.webp",
+                  "alt": "Bride in a pink lehenga resting her head beside palms with crescent-moon mehendi",
+                  "video": "",
+                  "description": "Bridal palms with crescent-moon centres. Photo: @light_chamber."
+                },
+                {
+                  "title": "Bridal back-hands",
+                  "category": "Bridal",
+                  "image": "/media/a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp",
+                  "alt": "Backs of both hands with detailed bridal mehendi in lattice and floral patterns",
+                  "video": "",
+                  "description": "Back-hand bridal detail with lattice, florals and finger bands."
+                },
+                {
+                  "title": "Bold floral palms",
+                  "category": "Arabic",
+                  "image": "/media/624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
+                  "alt": "Woman showing both palms with bold Arabic-style floral mehendi",
+                  "video": "",
+                  "description": "Big shaded Arabic florals with open space — striking and quick to apply."
+                },
+                {
+                  "title": "Arabic floral showcase",
+                  "category": "Arabic",
+                  "image": "/media/d74aba36-d8b6-4211-8391-193ac6343a4d.webp",
+                  "alt": "Palms with large shaded Arabic flowers held up to the camera",
+                  "video": "",
+                  "description": "Statement Arabic flowers across the palm and fingers."
+                },
+                {
+                  "title": "Twin mandala palms",
+                  "category": "Traditional",
+                  "image": "/media/0d6664e6-f474-45c1-8f13-6908a430b1ff.webp",
+                  "alt": "Two palms with matching traditional mandala mehendi",
+                  "video": "",
+                  "description": "Classic centred mandalas with fingertip detailing."
+                },
+                {
+                  "title": "Mandala in progress",
+                  "category": "Traditional",
+                  "image": "/media/ca42c06a-b4c4-45cd-bd23-792265525bcd.webp",
+                  "alt": "Henna cone drawing a layered mandala on a forearm",
+                  "video": "",
+                  "description": "A layered mandala taking shape, line by line."
+                },
+                {
+                  "title": "Forearm mandala",
+                  "category": "Traditional",
+                  "image": "/media/e4dd3352-5941-439e-b90b-cbc6b539a64d.webp",
+                  "alt": "Artist's cone finishing a detailed mandala on a forearm",
+                  "video": "",
+                  "description": "Dense traditional mandala with jaal (net) borders."
+                },
+                {
+                  "title": "Butterflies & mandala",
+                  "category": "Contemporary",
+                  "image": "/media/d710f4ea-4ed6-48d0-8aa1-f290eba81d7b.webp",
+                  "alt": "Hands with a mandala palm and modern butterfly mehendi on the back of the hand",
+                  "video": "",
+                  "description": "A modern mix: traditional palm, playful butterflies on the back."
+                },
+                {
+                  "title": "Portrait mehendi",
+                  "category": "Contemporary",
+                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
+                  "alt": "Artist drawing a woman's portrait in mehendi on a palm",
+                  "video": "",
+                  "description": "Portrait mehendi — a likeness drawn freehand in henna."
+                },
+                {
+                  "title": "Back mehendi",
+                  "category": "Contemporary",
+                  "image": "/media/cd06f55e-8b97-47fe-bf23-13d03346c59a.webp",
+                  "alt": "Black-and-white photo of the artist applying a large mehendi design across a woman's back",
+                  "video": "",
+                  "description": "Statement back mehendi for parties and shoots."
+                },
+                {
+                  "title": "Celebration laughs",
+                  "category": "Events",
+                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
+                  "alt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
+                  "video": "",
+                  "description": "Relaxed, joyful sessions that become part of the celebration."
+                },
+                {
+                  "title": "Mehendi ceremony",
+                  "category": "Events",
+                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
+                  "alt": "Artist applying mehendi to a seated guest at a decorated mehendi ceremony",
+                  "video": "",
+                  "description": "Mehendi ceremony set-ups with guests seated comfortably."
+                },
+                {
+                  "title": "Garden mehendi",
+                  "category": "Events",
+                  "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+                  "alt": "Artist applying mehendi to a smiling woman wearing a flower crown",
+                  "video": "",
+                  "description": "Daytime garden mehendi for the bride's friends and family."
+                },
+                {
+                  "title": "At-home session",
+                  "category": "Events",
+                  "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+                  "alt": "Artist applying mehendi to a client seated on a sofa at home",
+                  "video": "",
+                  "description": "We come to you — home sessions across Delhi."
+                },
+                {
+                  "title": "Rooftop session, Old Delhi",
+                  "category": "Events",
+                  "image": "/media/ecdd50e2-f7da-48a6-80af-b7ea7cc9ad12.webp",
+                  "alt": "Artist applying mehendi to a client at a rooftop table with Jama Masjid lit up behind them",
+                  "video": "",
+                  "description": "An evening session with a view of Jama Masjid."
+                },
+                {
+                  "title": "Home service",
+                  "category": "Events",
+                  "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
+                  "alt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
+                  "video": "",
+                  "description": "Careful, unhurried application in the comfort of home."
+                },
+                {
+                  "title": "Bridal hands in candlelight",
+                  "category": "Bridal",
+                  "alt": "Bridal hands with mehendi lit by candlelight",
+                  "description": "Hands decorated in soft light, the design kept close to the skin.",
+                  "image": "/media/new/candlelit-bridal-hands.webp",
+                  "video": "/media/new/candlelit-bridal-hands.mp4"
+                },
+                {
+                  "title": "Mandala on black canvas",
+                  "category": "Contemporary",
+                  "alt": "Artist painting a white mandala on a black canvas outdoors",
+                  "description": "Contemporary work, painted by hand on canvas.",
+                  "image": "/media/new/black-canvas-mandala.webp",
+                  "video": "/media/new/black-canvas-mandala.mp4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000w",
+            "type": "CTA",
+            "hidden": false,
+            "data": {
+              "heading": "Love a design?",
+              "text": "Mention it in your enquiry and we will tailor it to you.",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/pricing-and-booking",
+      "title": "Pricing & Booking",
+      "publishedAt": "2026-11-22 22:27:40",
+      "content": {
+        "seo": {
+          "title": "Pricing & Booking | Mehendi Lagwao",
+          "description": "How mehandi quotes work: what affects the price and how booking is confirmed.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000z",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "Pricing & booking",
+              "text": "Every celebration is different, so we quote after understanding what you need. There are no hidden extras once your quote is agreed. [Draft copy]",
+              "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
+              "imageAlt": "Guests having mehendi applied at a ceremony",
+              "video": "",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "chapters": [],
+              "secondaryLabel": "",
+              "secondaryHref": ""
+            }
+          },
+          {
+            "id": "s0010",
+            "type": "TextImage",
+            "hidden": false,
+            "data": {
+              "heading": "What shapes your quote",
+              "body": "- Coverage: hands only, up to elbows, feet\n- Design complexity and personal motifs\n- Number of people and artists needed\n- Date, timing and travel to your venue\n\nFixed package prices will be added here once approved by the business.",
+              "quote": "",
+              "image": "/media/e4dd3352-5941-439e-b90b-cbc6b539a64d.webp",
+              "imageAlt": "Artist's cone finishing a detailed mandala on a forearm",
+              "imageSide": "right",
+              "ctaLabel": "",
+              "ctaHref": ""
+            }
+          },
+          {
+            "id": "s0011",
+            "type": "Steps",
+            "hidden": false,
+            "data": {
+              "heading": "How booking works",
+              "items": [
+                {
+                  "title": "Ask",
+                  "text": "Send an enquiry with your date, area and the style you love. It takes a minute."
+                },
+                {
+                  "title": "Plan",
+                  "text": "We call or message to agree the design, number of people, timing and travel."
+                },
+                {
+                  "title": "Confirm",
+                  "text": "Your slot is booked only once we have agreed the details together."
+                },
+                {
+                  "title": "Celebrate",
+                  "text": "We arrive on time with fresh paste and leave you aftercare tips for deep colour."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0012",
+            "type": "FAQ",
+            "hidden": false,
+            "data": {
+              "heading": "Booking policies",
+              "items": [
+                {
+                  "q": "Is an advance required?",
+                  "a": "[Pending client approval — advance and payment terms]"
+                },
+                {
+                  "q": "What is the cancellation policy?",
+                  "a": "[Pending client approval — cancellation and rescheduling terms]"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s0013",
+            "type": "CTA",
+            "hidden": false,
+            "data": {
+              "heading": "Ready for your quote?",
+              "text": "It takes a minute to send your details.",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy",
+      "publishedAt": "2026-11-20 15:06:57",
+      "content": {
+        "seo": {
+          "title": "Privacy Policy | Mehendi Lagwao",
+          "description": "Privacy Policy for Mehendi Lagwao.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s0018",
+            "type": "RichText",
+            "hidden": false,
+            "data": {
+              "heading": "Privacy Policy",
+              "updated": "Pending client/legal approval",
+              "body": "## Content migration pending\nThe approved privacy policy text from the current mehandilagwao.com site will be migrated here and must be reviewed by the client or their legal advisor before launch.\n\n## Contact\nFor questions, email info@mehandilagwao.com or call +91 98185 00471."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services",
+      "title": "Services",
+      "publishedAt": "2026-11-22 22:27:40",
+      "content": {
+        "seo": {
+          "title": "Mehandi Services in Delhi | Mehendi Lagwao",
+          "description": "Bridal mehandi, party and event mehandi, Arabic designs and contemporary henna art in Delhi.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000f",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "Our services",
+              "text": "Choose a service to see what's included, or send us an enquiry and we will help you decide.",
+              "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+              "imageAlt": "A bride in red and gold showing her bridal mehendi",
+              "video": "",
+              "ctaLabel": "Enquire",
+              "ctaHref": "/contact",
+              "chapters": [],
+              "secondaryLabel": "",
+              "secondaryHref": ""
+            }
+          },
+          {
+            "id": "s000g",
+            "type": "ServiceGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Choose your style",
+              "intro": "Each one is drawn freehand; tell us what you love and we will shape it to you.",
+              "items": [
+                {
+                  "title": "Bridal Mehandi",
+                  "text": "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.",
+                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
+                  "imageAlt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
+                  "href": "/services/bridal-mehndi"
+                },
+                {
+                  "title": "Party & Events",
+                  "text": "Sangeet, mehndi nights, festivals and corporate celebrations — quick, elegant designs for every guest.",
+                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
+                  "imageAlt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
+                  "href": "/services/party-event-mehndi"
+                },
+                {
+                  "title": "Arabic Designs",
+                  "text": "Bold, flowing florals with graceful negative space. Striking on their own or paired with minimal jewellery.",
+                  "image": "/media/624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
+                  "imageAlt": "Woman showing both palms with bold Arabic-style floral mehendi",
+                  "href": "/contact?service=Arabic%20Designs"
+                },
+                {
+                  "title": "Contemporary Art",
+                  "text": "Minimal lines, geometric forms and modern placements for those who want something new.",
+                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
+                  "imageAlt": "Artist drawing a woman's portrait in mehendi on a palm",
+                  "href": "/contact?service=Contemporary%20Art"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000h",
+            "type": "TextImage",
+            "hidden": false,
+            "data": {
+              "heading": "Not sure which style?",
+              "body": "- Bridal: maximum detail, personal motifs, full hands and feet\n- Arabic: bold florals and open space, quicker to apply\n- Traditional: dense mandalas and paisleys\n- Contemporary: minimal, geometric and modern placements",
+              "quote": "",
+              "image": "/media/a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp",
+              "imageAlt": "Backs of both hands with detailed bridal mehendi in lattice and floral patterns",
+              "imageSide": "right",
+              "ctaLabel": "See examples",
+              "ctaHref": "/portfolio"
+            }
+          },
+          {
+            "id": "s000i",
+            "type": "Steps",
+            "hidden": true,
+            "data": {
+              "heading": "How booking works",
+              "items": [
+                {
+                  "title": "Ask",
+                  "text": "Send an enquiry with your date, area and the style you love. It takes a minute."
+                },
+                {
+                  "title": "Plan",
+                  "text": "We call or message to agree the design, number of people, timing and travel."
+                },
+                {
+                  "title": "Confirm",
+                  "text": "Your slot is booked only once we have agreed the details together."
+                },
+                {
+                  "title": "Celebrate",
+                  "text": "We arrive on time with fresh paste and leave you aftercare tips for deep colour."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000j",
+            "type": "ContactForm",
+            "hidden": false,
+            "data": {
+              "heading": "Ask for a quote",
+              "text": "Share a few details and we will get back to you within working hours to discuss your design and quote. This is an enquiry, not an instant booking.",
+              "defaultService": "",
+              "showContactDetails": "yes",
+              "image": "",
+              "imageAlt": ""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/bridal-mehndi",
+      "title": "Bridal Mehndi",
+      "publishedAt": "2026-11-20 16:30:55",
+      "content": {
+        "seo": {
+          "title": "Bridal Mehndi in Delhi | Mehendi Lagwao",
+          "description": "Detailed, personalised bridal mehndi for hands and feet in Delhi. Enquire with your wedding date and venue.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000k",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "Bridal mehendi",
+              "text": "Intricate, deeply personal designs for your hands and feet — with room for names, wedding motifs and the details you want to remember.",
+              "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+              "imageAlt": "Bride holding both mehendi-covered hands beside her face",
+              "video": "",
+              "ctaLabel": "Check your date",
+              "ctaHref": "#enquire",
+              "secondaryLabel": "See bridal work",
+              "secondaryHref": "/portfolio"
+            }
+          },
+          {
+            "id": "s000l",
+            "type": "TextImage",
+            "hidden": false,
+            "data": {
+              "heading": "Your story, in henna",
+              "body": "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.\n\n- Hidden initials and portrait motifs\n- Doli, baraat and wedding-story scenes\n- Matching designs for the bride's family\n\n[Draft copy — confirm inclusions with client]",
+              "quote": "",
+              "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+              "imageAlt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
+              "imageSide": "left",
+              "ctaLabel": "",
+              "ctaHref": ""
+            }
+          },
+          {
+            "id": "s000m",
+            "type": "Steps",
+            "hidden": false,
+            "data": {
+              "heading": "What to expect",
+              "items": [
+                {
+                  "title": "Consult",
+                  "text": "We talk through your outfit, rituals, coverage and favourite motifs."
+                },
+                {
+                  "title": "Design",
+                  "text": "You get a tailored quote for coverage, family members and travel."
+                },
+                {
+                  "title": "Confirm",
+                  "text": "We hold your date once the details are agreed."
+                },
+                {
+                  "title": "Celebrate",
+                  "text": "We arrive prepared and on time, with aftercare tips for deep colour."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000n",
+            "type": "PortfolioGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Recent bridal work",
+              "intro": "",
+              "showFilters": "no",
+              "ctaLabel": "",
+              "ctaHref": "",
+              "items": [
+                {
+                  "title": "Bride in red & gold",
+                  "category": "Bridal",
+                  "image": "/media/53b9d500-49d3-4eb4-baff-f0d303a5843e.webp",
+                  "alt": "Smiling bride in a red and gold saree holding up hands covered in detailed bridal mehendi",
+                  "video": "",
+                  "description": "Elbow-length bridal mehendi with fine fill-work, styled with a red Banarasi look."
+                },
+                {
+                  "title": "Bridal hands, framed",
+                  "category": "Bridal",
+                  "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
+                  "alt": "Bride holding both mehendi-covered hands beside her face",
+                  "video": "",
+                  "description": "Front and back of the hands in matching traditional bridal patterns."
+                },
+                {
+                  "title": "Elephant palanquin, arm",
+                  "category": "Bridal",
+                  "image": "/media/new/palanquin-elephant-arm.webp",
+                  "alt": "Arm with an elephant and palanquin motif in mehendi",
+                  "video": "/media/new/palanquin-elephant-arm.mp4",
+                  "description": "A traditional elephant-and-palanquin motif, from the first line to the last."
+                },
+                {
+                  "title": "Bridal feet",
+                  "category": "Bridal",
+                  "image": "/media/6ca109e8-dd1a-4a79-8aa4-922a68403cb3.webp",
+                  "alt": "Bride's feet decorated with intricate mehendi and red nail polish",
+                  "video": "",
+                  "description": "Matching bridal feet with lattice work and floral borders."
+                },
+                {
+                  "title": "Wedding-story motif",
+                  "category": "Bridal",
+                  "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
+                  "alt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
+                  "video": "",
+                  "description": "Figurative bridal mehendi that tells the couple's wedding story."
+                },
+                {
+                  "title": "Moon-motif bridal palms",
+                  "category": "Bridal",
+                  "image": "/media/d3c64b30-8464-4be5-ad32-ed7c2125c963.webp",
+                  "alt": "Bride in a pink lehenga resting her head beside palms with crescent-moon mehendi",
+                  "video": "",
+                  "description": "Bridal palms with crescent-moon centres. Photo: @light_chamber."
+                },
+                {
+                  "title": "Bridal back-hands",
+                  "category": "Bridal",
+                  "image": "/media/a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp",
+                  "alt": "Backs of both hands with detailed bridal mehendi in lattice and floral patterns",
+                  "video": "",
+                  "description": "Back-hand bridal detail with lattice, florals and finger bands."
+                },
+                {
+                  "title": "Bridal hands in candlelight",
+                  "category": "Bridal",
+                  "alt": "Bridal hands with mehendi lit by candlelight",
+                  "description": "Hands decorated in soft light, the design kept close to the skin.",
+                  "image": "/media/new/candlelit-bridal-hands.webp",
+                  "video": "/media/new/candlelit-bridal-hands.mp4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000o",
+            "type": "FAQ",
+            "hidden": false,
+            "data": {
+              "heading": "Questions brides ask",
+              "items": [
+                {
+                  "q": "How long does bridal mehndi take?",
+                  "a": "It depends on coverage and detail. We will give you a time estimate with your quote. [Draft copy]"
+                },
+                {
+                  "q": "Can you do mehndi for the family too?",
+                  "a": "Yes — include the number of family members in your enquiry so we can plan artists and time."
+                }
+              ]
+            }
+          },
+          {
+            "id": "enquire",
+            "type": "ContactForm",
+            "hidden": false,
+            "data": {
+              "heading": "Check your date",
+              "text": "Share a few details and we will get back to you within working hours to discuss your design and quote. This is an enquiry, not an instant booking.",
+              "defaultService": "Bridal Mehandi",
+              "showContactDetails": "yes"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/party-event-mehndi",
+      "title": "Party & Event Mehndi",
+      "publishedAt": "2026-11-20 16:30:55",
+      "content": {
+        "seo": {
+          "title": "Party & Event Mehndi in Delhi | Mehendi Lagwao",
+          "description": "Mehndi for sangeet, festivals, birthdays and corporate events in Delhi. Tell us your guest count for a quote.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s000q",
+            "type": "Hero",
+            "hidden": false,
+            "data": {
+              "heading": "Party mehendi",
+              "text": "Elegant, quick designs for every guest — at sangeets, mehndi nights, festivals, birthdays and corporate events.",
+              "image": "/media/cd06f55e-8b97-47fe-bf23-13d03346c59a.webp",
+              "imageAlt": "Black-and-white photo of the artist applying a large mehendi design across a woman's back",
+              "video": "",
+              "ctaLabel": "Get a quote",
+              "ctaHref": "#enquire",
+              "secondaryLabel": "",
+              "secondaryHref": ""
+            }
+          },
+          {
+            "id": "s000r",
+            "type": "ServiceGrid",
+            "hidden": false,
+            "data": {
+              "heading": "Perfect for",
+              "intro": "",
+              "items": [
+                {
+                  "title": "Sangeet & mehndi nights",
+                  "text": "Guest designs that keep the queue moving and the photos beautiful.",
+                  "image": "",
+                  "imageAlt": "",
+                  "href": ""
+                },
+                {
+                  "title": "Festivals",
+                  "text": "Teej, Karva Chauth, Eid and Diwali celebrations.",
+                  "image": "",
+                  "imageAlt": "",
+                  "href": ""
+                },
+                {
+                  "title": "Birthdays & get-togethers",
+                  "text": "A memorable activity for friends and family.",
+                  "image": "",
+                  "imageAlt": "",
+                  "href": ""
+                },
+                {
+                  "title": "Corporate events",
+                  "text": "A cultural touch for office celebrations and brand events.",
+                  "image": "",
+                  "imageAlt": "",
+                  "href": ""
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000s",
+            "type": "Steps",
+            "hidden": false,
+            "data": {
+              "heading": "How we plan it",
+              "items": [
+                {
+                  "title": "Count",
+                  "text": "Tell us the number of guests, the date, venue and timing."
+                },
+                {
+                  "title": "Plan",
+                  "text": "We suggest how many artists and which styles fit your schedule."
+                },
+                {
+                  "title": "Celebrate",
+                  "text": "We confirm once details are agreed, then arrive on time."
+                }
+              ]
+            }
+          },
+          {
+            "id": "s000t",
+            "type": "PortfolioGrid",
+            "hidden": false,
+            "data": {
+              "heading": "From recent celebrations",
+              "intro": "",
+              "showFilters": "no",
+              "ctaLabel": "",
+              "ctaHref": "",
+              "items": [
+                {
+                  "title": "Celebration laughs",
+                  "category": "Events",
+                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
+                  "alt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
+                  "video": "",
+                  "description": "Relaxed, joyful sessions that become part of the celebration."
+                },
+                {
+                  "title": "Mehendi ceremony",
+                  "category": "Events",
+                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
+                  "alt": "Artist applying mehendi to a seated guest at a decorated mehendi ceremony",
+                  "video": "",
+                  "description": "Mehendi ceremony set-ups with guests seated comfortably."
+                },
+                {
+                  "title": "Garden mehendi",
+                  "category": "Events",
+                  "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
+                  "alt": "Artist applying mehendi to a smiling woman wearing a flower crown",
+                  "video": "",
+                  "description": "Daytime garden mehendi for the bride's friends and family."
+                },
+                {
+                  "title": "At-home session",
+                  "category": "Events",
+                  "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
+                  "alt": "Artist applying mehendi to a client seated on a sofa at home",
+                  "video": "",
+                  "description": "We come to you — home sessions across Delhi."
+                },
+                {
+                  "title": "Rooftop session, Old Delhi",
+                  "category": "Events",
+                  "image": "/media/ecdd50e2-f7da-48a6-80af-b7ea7cc9ad12.webp",
+                  "alt": "Artist applying mehendi to a client at a rooftop table with Jama Masjid lit up behind them",
+                  "video": "",
+                  "description": "An evening session with a view of Jama Masjid."
+                },
+                {
+                  "title": "Home service",
+                  "category": "Events",
+                  "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
+                  "alt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
+                  "video": "",
+                  "description": "Careful, unhurried application in the comfort of home."
+                },
+                {
+                  "title": "Bridal hands in candlelight",
+                  "category": "Events",
+                  "alt": "Bridal hands with mehendi lit by candlelight",
+                  "description": "Hands decorated in soft light, the design kept close to the skin.",
+                  "image": "/media/new/candlelit-bridal-hands.webp",
+                  "video": "/media/new/candlelit-bridal-hands.mp4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "enquire",
+            "type": "ContactForm",
+            "hidden": false,
+            "data": {
+              "heading": "Get an event quote",
+              "text": "Share a few details and we will get back to you within working hours to discuss your design and quote. This is an enquiry, not an instant booking.",
+              "defaultService": "Party & Events",
+              "showContactDetails": "yes"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/terms",
+      "title": "Terms & Conditions",
+      "publishedAt": "2026-11-20 15:06:57",
+      "content": {
+        "seo": {
+          "title": "Terms & Conditions | Mehendi Lagwao",
+          "description": "Terms & Conditions for Mehendi Lagwao.",
+          "noindex": false
+        },
+        "sections": [
+          {
+            "id": "s0017",
+            "type": "RichText",
+            "hidden": false,
+            "data": {
+              "heading": "Terms & Conditions",
+              "updated": "Pending client/legal approval",
+              "body": "## Content migration pending\nThe approved terms & conditions text from the current mehandilagwao.com site will be migrated here and must be reviewed by the client or their legal advisor before launch.\n\n## Contact\nFor questions, email info@mehandilagwao.com or call +91 98185 00471."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "redirects": []
+}

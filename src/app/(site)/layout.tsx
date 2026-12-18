@@ -1,7 +1,7 @@
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import ScrollFX from "@/components/site/ScrollFX";
-import { getSettings } from "@/lib/cms";
+import { getSettings } from "@/lib/static-site";
 
 export const dynamic = "force-dynamic";
 

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { publishedForSitemap } from "@/lib/cms";
+import { publishedForSitemap } from "@/lib/static-site";
 
 export const dynamic = "force-dynamic";
 

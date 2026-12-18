@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { ViewTransition } from "react";
 import { notFound, permanentRedirect } from "next/navigation";
 import Sections from "@/components/site/Sections";
-import { getPublished, getSettings } from "@/lib/cms";
-import { findRedirect } from "@/lib/redirects";
+import { findRedirect, getPublished, getSettings } from "@/lib/static-site";
 
 // shortcut: rendered per request straight from SQLite (microseconds); add revalidatePath-on-publish caching when traffic needs it.
 export const dynamic = "force-dynamic";

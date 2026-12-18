@@ -304,7 +304,18 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
               )}
               {d.image && <div className="contact-photo"><img src={d.image} {...srcSet(d.image, "(max-width: 960px) 100vw, 40vw")} alt={d.imageAlt} width={1280} height={1600} loading="lazy" /></div>}
             </div>
-            <InquiryForm defaultService={preset} design={ctx.query.design ?? ""} sourcePath={ctx.path} phone={st.phone} hours={st.hours} />
+            {/* Static deployment: no enquiry backend, so the form is replaced by direct contact (never a fake submit). */}
+            {process.env.NEXT_PUBLIC_STATIC_SITE === "1" ? (
+              <div className="enquire-direct">
+                <p>Send your date, service and venue on WhatsApp, or call the studio.</p>
+                <div className="enquire-actions">
+                  <a className="btn-line" href={`https://wa.me/${(process.env.NEXT_PUBLIC_WHATSAPP || st.whatsapp || st.phone).replace(/\D/g, "")}`}>WhatsApp the studio</a>
+                  <a className="btn-line" href={tel(st.phone)}>Call {st.phone}</a>
+                </div>
+              </div>
+            ) : (
+              <InquiryForm defaultService={preset} design={ctx.query.design ?? ""} sourcePath={ctx.path} phone={st.phone} hours={st.hours} />
+            )}
           </div>
         </section>
       );

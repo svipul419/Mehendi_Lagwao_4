@@ -1,0 +1,27 @@
+{
+  "_about": "Page-level media choices applied by scripts/export-static.ts after the export. Each entry targets a section by page path and type. replace: set fields on items[index]. append: add items to the section. Missing targets fail the export.",
+  "replace": [
+    { "path": "/", "section": "PortfolioGrid", "index": 1, "set": { "title": "Full-sleeve bridal arm", "category": "Bridal", "alt": "Bridal mehendi covering a forearm in a full sleeve of pattern", "description": "A full sleeve of bridal pattern, filmed close.", "image": "/media/new/bridal-arm-sleeve.webp", "video": "/media/new/bridal-arm-sleeve.mp4" } },
+    { "path": "/", "section": "PortfolioGrid", "index": 2, "set": { "title": "Elephant palanquin, arm", "category": "Bridal", "alt": "Arm with an elephant and palanquin motif in mehendi", "description": "A traditional elephant-and-palanquin motif, from the first line to the last.", "image": "/media/new/palanquin-elephant-arm.webp", "video": "/media/new/palanquin-elephant-arm.mp4" } },
+    { "path": "/", "section": "PortfolioGrid", "index": 3, "set": { "title": "Chandelier, bridal hands", "category": "Bridal", "alt": "Bridal hands with mehendi raised under a chandelier", "description": "Mehendi drying in candlelight, the hands turning under the chandelier.", "image": "/media/new/chandelier-bride.webp", "video": "/media/new/chandelier-bride.mp4" } },
+    { "path": "/", "section": "ServiceGrid", "index": 3, "set": { "image": "/media/new/black-canvas-mandala.webp", "alt": "Mandala painted in white on a black canvas" } },
+
+    { "path": "/about", "section": "PortfolioGrid", "index": 1, "set": { "title": "Mandala on black canvas", "category": "Contemporary", "alt": "Artist painting a white mandala on a black canvas outdoors", "description": "Contemporary work, painted by hand on canvas.", "image": "/media/new/black-canvas-mandala.webp", "video": "/media/new/black-canvas-mandala.mp4" } },
+    { "path": "/about", "section": "PortfolioGrid", "index": 2, "set": { "title": "Portrait mehendi, in progress", "category": "Bridal", "alt": "A hand being decorated with fine mehendi line work", "description": "Fine line work, one motif at a time.", "image": "/media/new/hand-portrait-in-progress.webp", "video": "/media/new/hand-portrait-in-progress.mp4" } },
+
+    { "path": "/portfolio", "section": "PortfolioGrid", "index": 1, "set": { "title": "Full-sleeve bridal arm", "category": "Bridal", "alt": "Bridal mehendi covering a forearm in a full sleeve of pattern", "description": "A full sleeve of bridal pattern, filmed close.", "image": "/media/new/bridal-arm-sleeve.webp", "video": "/media/new/bridal-arm-sleeve.mp4" } },
+    { "path": "/services/bridal-mehndi", "section": "PortfolioGrid", "index": 2, "set": { "title": "Elephant palanquin, arm", "category": "Bridal", "alt": "Arm with an elephant and palanquin motif in mehendi", "description": "A traditional elephant-and-palanquin motif, from the first line to the last.", "image": "/media/new/palanquin-elephant-arm.webp", "video": "/media/new/palanquin-elephant-arm.mp4" } }
+  ],
+  "append": [
+    { "path": "/portfolio", "section": "PortfolioGrid", "items": [
+      { "title": "Bridal hands in candlelight", "category": "Bridal", "alt": "Bridal hands with mehendi lit by candlelight", "description": "Hands decorated in soft light, the design kept close to the skin.", "image": "/media/new/candlelit-bridal-hands.webp", "video": "/media/new/candlelit-bridal-hands.mp4" },
+      { "title": "Mandala on black canvas", "category": "Contemporary", "alt": "Artist painting a white mandala on a black canvas outdoors", "description": "Contemporary work, painted by hand on canvas.", "image": "/media/new/black-canvas-mandala.webp", "video": "/media/new/black-canvas-mandala.mp4" }
+    ] },
+    { "path": "/services/bridal-mehndi", "section": "PortfolioGrid", "items": [
+      { "title": "Bridal hands in candlelight", "category": "Bridal", "alt": "Bridal hands with mehendi lit by candlelight", "description": "Hands decorated in soft light, the design kept close to the skin.", "image": "/media/new/candlelit-bridal-hands.webp", "video": "/media/new/candlelit-bridal-hands.mp4" }
+    ] },
+    { "path": "/services/party-event-mehndi", "section": "PortfolioGrid", "items": [
+      { "title": "Bridal hands in candlelight", "category": "Events", "alt": "Bridal hands with mehendi lit by candlelight", "description": "Hands decorated in soft light, the design kept close to the skin.", "image": "/media/new/candlelit-bridal-hands.webp", "video": "/media/new/candlelit-bridal-hands.mp4" }
+    ] }
+  ]
+}

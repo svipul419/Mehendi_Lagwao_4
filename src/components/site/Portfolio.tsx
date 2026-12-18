@@ -97,7 +97,11 @@ export default function Portfolio({ items, variant }: { items: Design[]; variant
         {active && (
           <div className="lb">
             {active.video ? (
-              <video src={active.video} poster={active.image || undefined} controls autoPlay playsInline aria-label={active.alt} />
+              <video poster={active.image || undefined} controls autoPlay playsInline aria-label={active.alt} preload="metadata">
+                {/* WebM where the browser supports it, MP4 otherwise (only the new clips ship a WebM) */}
+                {active.video.startsWith("/media/new/") && <source src={active.video.replace(/\.mp4$/, ".webm")} type="video/webm" />}
+                <source src={active.video} type="video/mp4" />
+              </video>
             ) : (
               active.image && <img src={active.image} alt={active.alt} />
             )}

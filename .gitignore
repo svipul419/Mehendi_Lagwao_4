@@ -1,6 +1,29 @@
+# dependencies and build output
 node_modules/
 .next/
-data/
-.env*
-!.env.example
+out/
+.vercel/
+*.tsbuildinfo
 next-env.d.ts
+
+# secrets and local configuration: never commit
+.env
+.env.*
+!.env.example
+
+# runtime data: the SQLite database, uploads and backups stay on the editing machine
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# local tooling and OS files
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+coverage/
+
+# original client footage is kept outside the repo; only web-encoded copies are committed
+# (media/new/ and public/media/ are the deployable set)
