@@ -1,0 +1,19 @@
+/* Films in the photograph slots (Clip.tsx). Each takes its photograph's box, crop and motion from globals.css, but not
+   the photographs' colour filter: the clips carry their own grade (the films are never recoloured). */
+.panel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 1.2s var(--ease-out); }
+.sx-shot video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; will-change: transform; }
+.ti-media video { width: 100%; height: 100%; min-height: min(88svh, 920px); object-fit: cover; }
+.trio video, .sheet-item video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity 0.3s var(--ease-out); }
+.kw-photo video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.ws-disc video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ws-disc > * + * { opacity: 0; } /* still: the first disc only (as .ws-disc img + img) */
+.band-photo video { width: 100%; height: 100%; object-fit: cover; }
+.contact-photo video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+@media (max-width: 860px) { .ti-media video { min-height: 0; aspect-ratio: 4 / 5; } }
+@media (prefers-reduced-motion: no-preference) {
+  .panel a:hover video, .panel a:focus-visible video { scale: 1.04; }
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    .panel video { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+    .ti-media video { scale: 1.06; animation: drift linear both; animation-timeline: view(); animation-range: cover 0% cover 100%; }
+  }
+}

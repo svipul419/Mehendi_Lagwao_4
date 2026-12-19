@@ -4,13 +4,14 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { srcSet } from "@/lib/img";
 import { EASE_LEAVE, EASE_REVEAL } from "@/lib/motion";
+import Clip from "./Clip";
 
-export type SceneWord = { word: string; image?: string; imageAlt?: string };
+export type SceneWord = { word: string; image?: string; imageAlt?: string; video?: string };
 
 /** "Mehendi for …": the lead holds the screen while the word under it changes as you scroll, each word with its
  *  photograph in a round window. The scroll chooses the word; the change itself plays on a clock (never half-drawn).
  *  Still (no script / reduced motion): every word, under the first photograph. */
-export default function WordScene({ id, lead, items }: { id?: string; lead?: string; items: SceneWord[] }) {
+export default function WordScene({ id, lead, items, eager = false }: { id?: string; lead?: string; items: SceneWord[]; eager?: boolean }) {
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -20,7 +21,7 @@ export default function WordScene({ id, lead, items }: { id?: string; lead?: str
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       const words = gsap.utils.toArray<HTMLElement>(".ws-word", el);
-      const photo = (k: number) => el.querySelector<HTMLElement>(`.ws-disc img[data-i="${k}"]`);
+      const photo = (k: number) => el.querySelector<HTMLElement>(`.ws-disc [data-i="${k}"]`); // a photograph or a film
       el.classList.add("is-live");
       gsap.set(words, { yPercent: 110, opacity: 0 });
       gsap.set(words[0], { yPercent: 0, opacity: 1 });
@@ -54,7 +55,9 @@ export default function WordScene({ id, lead, items }: { id?: string; lead?: str
       <div className="ws-stage">
         {lead && <h2 className="ws-lead">{lead}</h2>}
         <div className="ws-disc" aria-hidden="true">
-          {items.map((it, i) => it.image && <img key={i} data-i={i} src={it.image} {...srcSet(it.image, "(max-width: 600px) 52vw, 30vh")} alt="" width={640} height={640} loading="lazy" decoding="async" />)}
+          {items.map((it, i) => it.video
+            ? <Clip key={i} data-i={i} src={it.video} poster={it.image} eager={eager && i === items.findIndex((x) => x.video)} width={640} height={640} />
+            : it.image && <img key={i} data-i={i} src={it.image} {...srcSet(it.image, "(max-width: 600px) 52vw, 30vh")} alt="" width={640} height={640} loading="lazy" decoding="async" />)}
         </div>
         <ul className="ws-words">
           {items.map((it, i) => <li key={i} className="ws-word">{it.word}</li>)}

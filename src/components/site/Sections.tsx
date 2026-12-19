@@ -6,6 +6,7 @@ import InquiryForm from "./InquiryForm";
 import HeroVideo from "./HeroVideo";
 import ServiceStory, { type Service } from "./ServiceStory";
 import WordScene, { type SceneWord } from "./WordScene";
+import Clip from "./Clip";
 import { tel } from "./Footer";
 import { posterFor, srcSet } from "@/lib/img";
 
@@ -74,7 +75,7 @@ const FEATURED = 6; // photographs that float past the "Selected work" title on 
 
 type Ctx = { settings: Settings; query: { service?: string; design?: string }; path: string };
 
-function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; afterFilm: boolean }) {
+function Block({ s, h1, ctx, afterFilm, eager }: { s: Section; h1: boolean; ctx: Ctx; afterFilm: boolean; eager: boolean }) {
   const d = s.data as D;
   const H = h1 ? "h1" : "h2";
   switch (s.type) {
@@ -160,7 +161,9 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
               {d.quote && <p className="statement ink"><Words text={d.quote} /></p>}
               {d.ctaLabel && <div className="actions"><Btn label={d.ctaLabel} href={d.ctaHref} /></div>}
             </div>
-            {d.image && <div className="ti-media"><img src={d.image} {...srcSet(d.image, "(max-width: 860px) 100vw, 50vw")} alt={d.imageAlt} loading="lazy" width={1280} height={1600} /></div>}
+            {(d.video || d.image) && <div className="ti-media">{d.video
+              ? <Clip src={d.video} poster={d.image} label={d.imageAlt} eager={eager} width={1280} height={1600} />
+              : <img src={d.image} {...srcSet(d.image, "(max-width: 860px) 100vw, 50vw")} alt={d.imageAlt} loading="lazy" width={1280} height={1600} />}</div>}
           </div>
         </section>
       );
@@ -175,7 +178,8 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
       const pictured = list.some((it) => it.image);
       // straight after the film, the services continue it as its next chapter
       // the chapter pairs each service with its own photograph, so it needs one for every service
-      if (afterFilm && list.every((it) => it.image)) return <ServiceStory id={s.id} heading={d.heading} intro={d.intro} items={list as unknown as Service[]} />;
+      if (afterFilm && list.every((it) => it.image)) return <ServiceStory id={s.id} heading={d.heading} intro={d.intro} items={list as unknown as Service[]} eager={eager} />;
+      const firstClip = list.findIndex((it) => it.video);
       return (
         <section id={s.id} className="sec">
           <div className="wrap"><Head heading={d.heading} intro={d.intro} h1={h1} /></div>
@@ -184,7 +188,9 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
               {list.map((it, n) => {
                 const inner = (
                   <>
-                    {it.image && <img src={it.image} {...srcSet(it.image, "(max-width: 760px) 100vw, 50vw")} alt={it.imageAlt} loading="lazy" width={1280} height={1600} />}
+                    {it.video
+                      ? <Clip src={it.video} poster={it.image} label={it.imageAlt} eager={eager && n === firstClip} width={1280} height={1600} />
+                      : it.image && <img src={it.image} {...srcSet(it.image, "(max-width: 760px) 100vw, 50vw")} alt={it.imageAlt} loading="lazy" width={1280} height={1600} />}
                     <span className="panel-copy">
                       <h3>{it.title}</h3>
                       {it.text && <p>{it.text}</p>}
@@ -213,7 +219,7 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
             <div className="wk-stage">
               {d.heading && <H className="wk-title"><Words text={d.heading} /></H>}
             </div>
-            <Portfolio items={designs.slice(0, FEATURED)} variant="trio" />
+            <Portfolio items={designs.slice(0, FEATURED)} variant="trio" eager={eager} />
             {/* the line and the action follow the work (under the title they would sit beneath the passing photographs) */}
             <div className="more-row">
               {d.intro && <p>{d.intro}</p>}
@@ -225,7 +231,7 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
       return (
         <section id={s.id} className="sec wrap">
           <Head heading={d.heading} intro={d.intro} h1={h1} />
-          <Portfolio items={designs} variant="sheet" />
+          <Portfolio items={designs} variant="sheet" eager={eager} />
           {d.ctaLabel && (
             <p className="more-row"><Btn label={d.ctaLabel || "View the gallery"} href={d.ctaHref || "/portfolio"} /></p>
           )}
@@ -238,7 +244,9 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
         <section id={s.id} className="sec wrap kw" data-ground="maroon">
           <div className="kw-side">
             {d.heading && <H className="kw-title"><Words text={d.heading} /></H>}
-            {d.image && <div className="kw-photo"><img src={d.image} {...srcSet(d.image, "(max-width: 860px) 60vw, 340px")} alt={d.imageAlt ?? ""} width={1280} height={1600} loading="lazy" /></div>}
+            {(d.video || d.image) && <div className="kw-photo">{d.video
+              ? <Clip src={d.video} poster={d.image} label={d.imageAlt} eager={eager} width={1280} height={1600} />
+              : <img src={d.image} {...srcSet(d.image, "(max-width: 860px) 60vw, 340px")} alt={d.imageAlt ?? ""} width={1280} height={1600} loading="lazy" />}</div>}
           </div>
           <div className="quotes">
             {items(s).map((it, n) => (
@@ -274,12 +282,14 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
         </section>
       );
     case "WordScene":
-      return <WordScene id={s.id} lead={d.heading} items={items(s) as unknown as SceneWord[]} />;
+      return <WordScene id={s.id} lead={d.heading} items={items(s) as unknown as SceneWord[]} eager={eager} />;
     case "CTA":
       return (
         <section id={s.id} className={`band${d.image ? " has-photo" : ""}`}>
           {/* the closing shot: a full-screen photograph under the films' shading */}
-          {d.image && <div className="band-photo"><img src={d.image} {...srcSet(d.image, "100vw")} alt={d.imageAlt ?? ""} width={1600} height={1000} loading="lazy" /></div>}
+          {d.image && <div className="band-photo">{d.video
+            ? <Clip src={d.video} poster={d.image} label={d.imageAlt} eager={eager} width={1600} height={1000} />
+            : <img src={d.image} {...srcSet(d.image, "100vw")} alt={d.imageAlt ?? ""} width={1600} height={1000} loading="lazy" />}</div>}
           <H><Words text={d.heading} /></H>
           {d.text && <p>{d.text}</p>}
           <Btn label={d.ctaLabel || "Enquire"} href={d.ctaHref || "/contact"} />
@@ -302,7 +312,9 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
                   <li><span>Hours</span><strong>{st.hours}</strong></li>
                 </ul>
               )}
-              {d.image && <div className="contact-photo"><img src={d.image} {...srcSet(d.image, "(max-width: 960px) 100vw, 40vw")} alt={d.imageAlt} width={1280} height={1600} loading="lazy" /></div>}
+              {(d.video || d.image) && <div className="contact-photo">{d.video
+                ? <Clip src={d.video} poster={d.image} label={d.imageAlt} eager={eager} width={1280} height={1600} />
+                : <img src={d.image} {...srcSet(d.image, "(max-width: 960px) 100vw, 40vw")} alt={d.imageAlt} width={1280} height={1600} loading="lazy" />}</div>}
             </div>
             {/* Static deployment: no enquiry backend, so the form is replaced by direct contact (never a fake submit). */}
             {process.env.NEXT_PUBLIC_STATIC_SITE === "1" ? (
@@ -336,10 +348,12 @@ function Block({ s, h1, ctx, afterFilm }: { s: Section; h1: boolean; ctx: Ctx; a
 /** Hidden sections are not rendered at all — no empty wrapper, no gap. The first visible heading is the page H1. */
 export default function Sections({ sections, ...ctx }: { sections: Section[] } & Ctx) {
   const visible = sections.filter((s) => !s.hidden);
+  // the first section (after the hero) holding a film loads its first film at once; every other film loads metadata
+  const firstClip = visible.findIndex((s) => s.type !== "Hero" && (Boolean(s.data.video) || items(s).some((it) => it.video)));
   return (
     <>
       {visible.map((s, n) => (
-        <Block key={s.id} s={s} h1={n === 0} ctx={ctx}
+        <Block key={s.id} s={s} h1={n === 0} ctx={ctx} eager={n === firstClip}
           afterFilm={n > 0 && visible[n - 1].type === "Hero" && Boolean(visible[n - 1].data.video)} />
       ))}
     </>

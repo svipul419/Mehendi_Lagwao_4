@@ -6,3 +6,6 @@ export function srcSet(src: string | undefined, sizes = "(max-width: 700px) 100v
 
 /** Poster still for a video stored as /media/<id>.mp4 (the import writes /media/<id>.webp next to it). */
 export const posterFor = (video: string) => video.replace(/\.mp4$/, ".webp");
+
+/** WebM twin of a clip: the client clips (/media/new/) and the photo-slot films (/video/) ship one; library uploads do not. */
+export const webmFor = (video: string) => (/^\/(media\/new|video)\//.test(video) ? video.replace(/\.mp4$/, ".webm") : undefined);

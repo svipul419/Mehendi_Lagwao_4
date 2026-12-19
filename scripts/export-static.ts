@@ -22,7 +22,7 @@ const redirects = listRedirects().map((r) => ({ from: r.from_path, to: r.to_path
 const settings = getSettings();
 
 // Apply the page-level media map (replace items, append items). Every target must exist.
-type Section = { type: string; data: { items?: Record<string, unknown>[] } };
+type Section = { type: string; data: Record<string, unknown> & { items?: Record<string, unknown>[] } };
 type MapEdit = { path: string; section: string; index?: number; set?: Record<string, unknown>; items?: Record<string, unknown>[] };
 const map = JSON.parse(fs.readFileSync(path.join(root, "src", "content", "media-map.json"), "utf8")) as { replace: MapEdit[]; append: MapEdit[] };
 const sectionOf = (e: MapEdit) => {
@@ -33,7 +33,8 @@ const sectionOf = (e: MapEdit) => {
   return sec;
 };
 for (const e of map.replace) {
-  const item = sectionOf(e).data.items?.[e.index ?? -1];
+  // no index: the fields are set on the section itself (a TextImage's or CTA's own image and film)
+  const item = e.index === undefined ? sectionOf(e).data : sectionOf(e).data.items?.[e.index];
   if (!item) throw new Error(`media-map: ${e.path} ${e.section} has no item ${e.index}`);
   Object.assign(item, e.set);
 }

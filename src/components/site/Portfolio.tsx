@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { srcSet } from "@/lib/img";
+import { srcSet, webmFor } from "@/lib/img";
+import Clip from "./Clip";
 
 export type Design = { title: string; category: string; image: string; alt: string; video?: string; description: string };
 
@@ -41,7 +42,7 @@ async function closeTopLayer(el: HTMLDialogElement) {
 }
 
 /** "sheet": the full filterable gallery. "trio": a short row of featured designs. */
-export default function Portfolio({ items, variant }: { items: Design[]; variant: "sheet" | "trio" }) {
+export default function Portfolio({ items, variant, eager = false }: { items: Design[]; variant: "sheet" | "trio"; eager?: boolean }) {
   const cats = ["All", ...new Set(items.map((i) => i.category))];
   const [cat, setCat] = useState("All");
   const [active, setActive] = useState<Design | null>(null);
@@ -54,10 +55,14 @@ export default function Portfolio({ items, variant }: { items: Design[]; variant
   };
   const close = () => dlg.current && closeTopLayer(dlg.current);
 
-  const tile = (d: Design, sizes: string) => (
+  const firstClip = shown.findIndex((d) => d.video);
+
+  const tile = (d: Design, sizes: string, n: number) => (
     <button type="button" onClick={() => open(d)} aria-label={`View ${d.title}${d.video ? " (video)" : ""}`}>
       {/* the photograph's own frame clips its hover lean, so it never spills into the caption */}
-      {d.image && <span className="ph"><img src={d.image} {...srcSet(d.image, sizes)} alt={d.alt} loading="lazy" width={640} height={800} /></span>}
+      {d.video
+        ? <span className="ph"><Clip src={d.video} poster={d.image} label={d.alt} eager={eager && n === firstClip} width={640} height={800} /></span>
+        : d.image && <span className="ph"><img src={d.image} {...srcSet(d.image, sizes)} alt={d.alt} loading="lazy" width={640} height={800} /></span>}
       {d.video && <span className="play"><PlayIcon /></span>}
       <span className="cap">{d.title}<small>{d.category}{d.video ? ", film" : ""}</small></span>
     </button>
@@ -79,7 +84,7 @@ export default function Portfolio({ items, variant }: { items: Design[]; variant
       <ul key={cat} className={variant === "sheet" ? "sheet" : "trio"}>
         {shown.map((d, n) => (
           <li key={d.title + d.image} className="sheet-item reveal" style={{ "--i": n % 3 } as React.CSSProperties}>
-            {tile(d, variant === "sheet" ? "(max-width: 700px) 100vw, 25vw" : n === 0 ? "(max-width: 600px) 100vw, (max-width: 900px) 55vw, 38vw" : "(max-width: 600px) 100vw, (max-width: 900px) 42vw, 29vw")}
+            {tile(d, variant === "sheet" ? "(max-width: 700px) 100vw, 25vw" : n === 0 ? "(max-width: 600px) 100vw, (max-width: 900px) 55vw, 38vw" : "(max-width: 600px) 100vw, (max-width: 900px) 42vw, 29vw", n)}
           </li>
         ))}
       </ul>
@@ -97,9 +102,9 @@ export default function Portfolio({ items, variant }: { items: Design[]; variant
         {active && (
           <div className="lb">
             {active.video ? (
-              <video poster={active.image || undefined} controls autoPlay playsInline aria-label={active.alt} preload="metadata">
-                {/* WebM where the browser supports it, MP4 otherwise (only the new clips ship a WebM) */}
-                {active.video.startsWith("/media/new/") && <source src={active.video.replace(/\.mp4$/, ".webm")} type="video/webm" />}
+              <video poster={active.image || undefined} controls autoPlay muted loop playsInline aria-label={active.alt} preload="metadata">
+                {/* WebM where the browser supports it, MP4 otherwise (only the new clips and the photo-slot films ship a WebM) */}
+                {webmFor(active.video) && <source src={webmFor(active.video)} type="video/webm" />}
                 <source src={active.video} type="video/mp4" />
               </video>
             ) : (

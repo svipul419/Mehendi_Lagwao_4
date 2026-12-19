@@ -7,8 +7,9 @@ import { SplitText } from "gsap/SplitText";
 import { playWords } from "./HeroVideo";
 import { SCRUB } from "@/lib/motion";
 import { srcSet } from "@/lib/img";
+import Clip from "./Clip";
 
-export type Service = { title: string; text?: string; image?: string; imageAlt?: string; href?: string };
+export type Service = { title: string; text?: string; image?: string; imageAlt?: string; video?: string; href?: string };
 
 // Scroll choreography in units of UNIT svh. The section rises in (its own trigger), then holds while each service
 // takes the stage in turn.
@@ -22,7 +23,7 @@ const INTRO = 1; // the first photograph opening out of the film's black, and th
  *  name lights, its photograph opens inside the last one through the hero's portrait window and grows to fill the
  *  screen, its words arrive like the captions. Reduced motion or no script: names, descriptions and the first
  *  photograph, still. */
-export default function ServiceStory({ id, heading, intro, items }: { id?: string; heading?: string; intro?: string; items: Service[] }) {
+export default function ServiceStory({ id, heading, intro, items, eager = false }: { id?: string; heading?: string; intro?: string; items: Service[]; eager?: boolean }) {
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -108,16 +109,17 @@ export default function ServiceStory({ id, heading, intro, items }: { id?: strin
       tl.set(shots[0], { autoAlpha: 1 }, 0)
         .fromTo(shots[0], { clipPath: point }, { clipPath: shut, duration: 0.18, ease: "sine.out", immediateRender: false }, 0)
         .fromTo(shots[0], { clipPath: shut }, { clipPath: open, duration: 0.6, ease: "sine.inOut", immediateRender: false }, 0.18) // explicit from: a read-back inset pairs wrongly
-        .fromTo(shots[0].querySelector("img"), { scale: 1.08 }, { scale: 1, duration: 0.78, ease: "sine.out", immediateRender: false }, 0);
+        .fromTo(shots[0].firstElementChild, { scale: 1.08 }, { scale: 1, duration: 0.78, ease: "sine.out", immediateRender: false }, 0);
 
       // Holding: each service takes the screen in turn; the line under the index shows how far through you are
       if (bar) tl.fromTo(bar, { scaleX: 1 / n }, { scaleX: 1, duration: (n - 1) * STEP + 0.3 }, INTRO);
       for (let k = 1; k < n; k++) {
         // the next photograph opens inside the current one, which pushes in and dims behind it: the hero's dive
-        tl.to(shots[k - 1].querySelector("img"), { scale: 1.06, opacity: 0.45, duration: 0.7, ease: "sine.in" }, at(k))
+        // the shot's photograph or film (its only child)
+        tl.to(shots[k - 1].firstElementChild, { scale: 1.06, opacity: 0.45, duration: 0.7, ease: "sine.in" }, at(k))
           .set(shots[k], { autoAlpha: 1 }, at(k))
           .fromTo(shots[k], { clipPath: shut }, { clipPath: open, duration: 0.7, ease: "sine.inOut", immediateRender: false }, at(k))
-          .fromTo(shots[k].querySelector("img"), { scale: 1.08 }, { scale: 1, duration: 0.7, ease: "power2.out", immediateRender: false }, at(k));
+          .fromTo(shots[k].firstElementChild, { scale: 1.08 }, { scale: 1, duration: 0.7, ease: "power2.out", immediateRender: false }, at(k));
       }
       tl.set({}, {}, total);
       const onRefresh = () => el.classList.toggle("is-on", tl.time() > 0.001); // e.g. a reload part-way down
@@ -160,7 +162,9 @@ export default function ServiceStory({ id, heading, intro, items }: { id?: strin
         <div className="sx-frame">
           {items.map((it, i) => it.image && (
             <div key={i} className="sx-shot">
-              <img src={it.image} {...srcSet(it.image, "100vw")} alt={it.imageAlt ?? ""} width={1280} height={1600} loading="lazy" decoding="async" />
+              {it.video
+                ? <Clip src={it.video} poster={it.image} label={it.imageAlt} eager={eager && i === items.findIndex((x) => x.video)} width={1280} height={1600} />
+                : <img src={it.image} {...srcSet(it.image, "100vw")} alt={it.imageAlt ?? ""} width={1280} height={1600} loading="lazy" decoding="async" />}
             </div>
           ))}
         </div>
