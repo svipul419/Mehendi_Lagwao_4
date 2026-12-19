@@ -206,7 +206,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .sx-frame {
   grid-column: 2; grid-row: 1 / span 2; position: relative; aspect-ratio: 9 / 16; max-height: 80svh; justify-self: center; width: 100%; max-width: 420px;
 }
-.sx-shot { position: absolute; inset: 0; overflow: clip; border-radius: 3px; }
+.sx-shot { position: absolute; inset: 0; overflow: clip; border-radius: 0; }
 .sx-shot + .sx-shot { display: none; } /* still: the first photograph only */
 .sx-shot img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; filter: saturate(0.74) sepia(0.08) brightness(0.94) contrast(1.04); will-change: transform; } /* the site's one lamplit grade (as .ph img etc.) */
 .sx-shade, .sx-index { display: none; }

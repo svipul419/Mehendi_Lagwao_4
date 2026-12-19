@@ -11,8 +11,8 @@ const art = (i: number) => `/art/art-${String(i).padStart(2, "0")}.svg`;
 const PLACEHOLDER = "Placeholder artwork — to be replaced with an original client photo";
 
 const SERVICE_CARDS = [
-  { title: "Bridal Mehandi", text: "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.", image: art(2), imageAlt: PLACEHOLDER, href: "/services/bridal-mehndi" },
-  { title: "Party & Events", text: "Sangeet, mehndi nights, festivals and corporate celebrations — quick, elegant designs for every guest.", image: art(4), imageAlt: PLACEHOLDER, href: "/services/party-event-mehndi" },
+  { title: "Bridal Mehendi", text: "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.", image: art(2), imageAlt: PLACEHOLDER, href: "/services/bridal-mehndi" },
+  { title: "Party & Events", text: "Sangeet, mehendi nights, festivals and corporate celebrations — quick, elegant designs for every guest.", image: art(4), imageAlt: PLACEHOLDER, href: "/services/party-event-mehndi" },
   { title: "Arabic Designs", text: "Bold, flowing florals with graceful negative space. Striking on their own or paired with minimal jewellery.", image: art(3), imageAlt: PLACEHOLDER, href: "/contact?service=Arabic%20Designs" },
   { title: "Contemporary Art", text: "Minimal lines, geometric forms and modern placements for those who want something new.", image: art(6), imageAlt: PLACEHOLDER, href: "/contact?service=Contemporary%20Art" },
 ];
@@ -31,10 +31,10 @@ const PORTFOLIO = [
 ];
 
 const TESTIMONIALS = [
-  { quote: "The bridal Mehandi was absolutely stunning! Every detail was perfect.", author: "Bride" },
+  { quote: "The bridal Mehendi was absolutely stunning! Every detail was perfect.", author: "Bride" },
   { quote: "Professional, creative, and always on time. Their Arabic designs are exceptional.", author: "Event Organizer" },
-  { quote: "I get my Mehandi done for every festival and celebration.", author: "Festival Enthusiast" },
-  { quote: "Beautiful designs and flawless execution. Our events feel incomplete without their Mehandi artistry.", author: "Event Organizer" },
+  { quote: "I get my Mehendi done for every festival and celebration.", author: "Festival Enthusiast" },
+  { quote: "Beautiful designs and flawless execution. Our events feel incomplete without their Mehendi artistry.", author: "Event Organizer" },
 ];
 
 const BOOKING_STEPS = [
@@ -76,12 +76,12 @@ const PAGES: SeedPage[] = [
     path: "/",
     title: "Home",
     content: {
-      seo: { title: "Mehendi Lagwao | Contemporary Henna Artistry in Delhi", description: "Bridal, Arabic, party and contemporary mehandi in Delhi. Tailored designs, on-time artists and a simple enquiry-first booking process.", noindex: false },
+      seo: { title: "Mehendi Lagwao | Contemporary Henna Artistry in Delhi", description: "Bridal, Arabic, party and contemporary mehendi in Delhi. Tailored designs, on-time artists and a simple enquiry-first booking process.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "Contemporary Henna Artistry · Delhi", heading: "Transforming tradition into elegance", text: "Mehandi is more than a decorative art — it is emotion, culture, and celebration woven into intricate patterns. Tell us about your day and we will design something that is yours alone.", image: art(1), imageAlt: PLACEHOLDER, ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "Explore portfolio", secondaryHref: "/portfolio" }),
+        sec("Hero", { eyebrow: "Contemporary Henna Artistry · Delhi", heading: "Transforming tradition into elegance", text: "Mehendi is more than a decorative art — it is emotion, culture, and celebration woven into intricate patterns. Tell us about your day and we will design something that is yours alone.", image: art(1), imageAlt: PLACEHOLDER, ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "Explore portfolio", secondaryHref: "/portfolio" }),
         sec("Stats", { items: [{ value: "10+", label: "Years of artistry" }, { value: "4", label: "Signature services" }, { value: "Daily", label: "9 AM – 8 PM" }, { value: "Delhi", label: "Studio base" }] }),
         sec("ServiceGrid", { eyebrow: "What we do", heading: "Signature services", intro: "From the most detailed bridal work to quick, elegant designs for every guest.", items: SERVICE_CARDS }),
-        sec("TextImage", { eyebrow: "Our story", heading: "Every curve tells a story", body: "Rooted in tradition and elevated through artistry, we craft Mehandi experiences that become timeless memories of your most cherished celebrations.\n\nEach design starts with a conversation — your outfit, your rituals, the details you want to keep forever.", quote: "Every curve tells a story, every detail holds meaning.", image: art(5), imageAlt: PLACEHOLDER, imageSide: "left", ctaLabel: "About us", ctaHref: "/about" }),
+        sec("TextImage", { eyebrow: "Our story", heading: "Every curve tells a story", body: "Rooted in tradition and elevated through artistry, we craft Mehendi experiences that become timeless memories of your most cherished celebrations.\n\nEach design starts with a conversation — your outfit, your rituals, the details you want to keep forever.", quote: "Every curve tells a story, every detail holds meaning.", image: art(5), imageAlt: PLACEHOLDER, imageSide: "left", ctaLabel: "About us", ctaHref: "/about" }),
         sec("PortfolioGrid", { eyebrow: "Portfolio", heading: "Selected work", intro: "", showFilters: "no", ctaLabel: "See the full gallery", ctaHref: "/portfolio", items: PORTFOLIO.slice(0, 6) }),
         sec("Steps", { eyebrow: "How it works", heading: "From enquiry to celebration", items: BOOKING_STEPS }),
         sec("Testimonials", { eyebrow: "Real stories • Real experiences", heading: "What our clients say", items: TESTIMONIALS }),
@@ -96,7 +96,7 @@ const PAGES: SeedPage[] = [
     content: {
       seo: { title: "About Us | Mehendi Lagwao", description: "Over ten years of henna artistry rooted in tradition and elevated through craft, based in Delhi.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "About us", heading: "The visionary behind every design", text: "Mehandi is more than a decorative art — it is emotion, culture, and celebration woven into intricate patterns.", image: art(5), imageAlt: PLACEHOLDER, ctaLabel: "Explore portfolio", ctaHref: "/portfolio", secondaryLabel: "", secondaryHref: "" }),
+        sec("Hero", { eyebrow: "About us", heading: "The visionary behind every design", text: "Mehendi is more than a decorative art — it is emotion, culture, and celebration woven into intricate patterns.", image: art(5), imageAlt: PLACEHOLDER, ctaLabel: "Explore portfolio", ctaHref: "/portfolio", secondaryLabel: "", secondaryHref: "" }),
         sec("TextImage", { eyebrow: "Our approach", heading: "Transforming tradition into elegance", body: "We combine time-honoured motifs with a modern eye for placement and balance.", quote: "Every curve tells a story, every detail holds meaning.", image: art(2), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
         sec("Stats", { items: [{ value: "10+", label: "Years of artistry" }, { value: "4", label: "Signature services" }, { value: "Delhi", label: "Studio base" }] }),
         sec("PortfolioGrid", { eyebrow: "Our work", heading: "A few favourites", intro: "", showFilters: "no", ctaLabel: "View all work", ctaHref: "/portfolio", items: PORTFOLIO.slice(0, 3) }),
@@ -108,9 +108,9 @@ const PAGES: SeedPage[] = [
     path: "/services",
     title: "Services",
     content: {
-      seo: { title: "Mehandi Services in Delhi | Mehendi Lagwao", description: "Bridal mehandi, party and event mehandi, Arabic designs and contemporary henna art in Delhi.", noindex: false },
+      seo: { title: "Mehendi Services in Delhi | Mehendi Lagwao", description: "Bridal mehendi, party and event mehendi, Arabic designs and contemporary henna art in Delhi.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "Services", heading: "Mehandi for every celebration", text: "Choose a service to see what's included, or send us an enquiry and we will help you decide.", image: "", imageAlt: "", ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "", secondaryHref: "" }),
+        sec("Hero", { eyebrow: "Services", heading: "Mehendi for every celebration", text: "Choose a service to see what's included, or send us an enquiry and we will help you decide.", image: "", imageAlt: "", ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "", secondaryHref: "" }),
         sec("ServiceGrid", { eyebrow: "", heading: "Our four services", intro: "", items: SERVICE_CARDS }),
         sec("TextImage", { eyebrow: "Not sure which style?", heading: "A quick guide", body: "- Bridal: maximum detail, personal motifs, full hands and feet\n- Arabic: bold florals and open space, quicker to apply\n- Traditional: dense mandalas and paisleys\n- Contemporary: minimal, geometric and modern placements", quote: "", image: art(3), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "See examples", ctaHref: "/portfolio" }),
         sec("Steps", { eyebrow: "How booking works", heading: "Simple and personal", items: BOOKING_STEPS }),
@@ -120,35 +120,35 @@ const PAGES: SeedPage[] = [
   },
   {
     path: "/services/bridal-mehndi",
-    title: "Bridal Mehndi",
+    title: "Bridal Mehendi",
     content: {
-      seo: { title: "Bridal Mehndi in Delhi | Mehendi Lagwao", description: "Detailed, personalised bridal mehndi for hands and feet in Delhi. Enquire with your wedding date and venue.", noindex: false },
+      seo: { title: "Bridal Mehendi in Delhi | Mehendi Lagwao", description: "Detailed, personalised bridal mehendi for hands and feet in Delhi. Enquire with your wedding date and venue.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "Bridal Mehandi", heading: "Bridal mehndi, designed around your story", text: "Intricate, deeply personal designs for your hands and feet — with room for names, wedding motifs and the details you want to remember.", image: art(2), imageAlt: PLACEHOLDER, ctaLabel: "Check your date", ctaHref: "#enquire", secondaryLabel: "See bridal work", secondaryHref: "/portfolio" }),
+        sec("Hero", { eyebrow: "Bridal Mehendi", heading: "Bridal mehendi, designed around your story", text: "Intricate, deeply personal designs for your hands and feet — with room for names, wedding motifs and the details you want to remember.", image: art(2), imageAlt: PLACEHOLDER, ctaLabel: "Check your date", ctaHref: "#enquire", secondaryLabel: "See bridal work", secondaryHref: "/portfolio" }),
         sec("TextImage", { eyebrow: "Personalisation", heading: "Styles and customisation", body: "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.", quote: "", image: art(7), imageAlt: PLACEHOLDER, imageSide: "left", ctaLabel: "", ctaHref: "" }),
         sec("Steps", { eyebrow: "Bridal process", heading: "What to expect", items: [
           { title: "Consultation", text: "We discuss your outfit, rituals, coverage and favourite motifs." },
           { title: "Design & quote", text: "You receive a tailored quote based on coverage, family members and travel." },
           { title: "Confirmation", text: "We confirm your date once the details are agreed." },
-          { title: "Your mehndi day", text: "We arrive prepared and on time, with aftercare tips for deep colour." },
+          { title: "Your mehendi day", text: "We arrive prepared and on time, with aftercare tips for deep colour." },
         ] }),
         sec("PortfolioGrid", { eyebrow: "Bridal portfolio", heading: "Recent bridal work", intro: "", showFilters: "no", ctaLabel: "", ctaHref: "", items: PORTFOLIO.filter((p) => p.category === "Bridal") }),
         sec("FAQ", { eyebrow: "Bridal FAQ", heading: "Questions brides ask", items: [
-          { q: "Can you do mehndi for the family too?", a: "Yes — include the number of family members in your enquiry so we can plan artists and time." },
+          { q: "Can you do mehendi for the family too?", a: "Yes — include the number of family members in your enquiry so we can plan artists and time." },
         ] }),
-        { ...contactForm("Bridal Mehandi"), id: "enquire" },
+        { ...contactForm("Bridal Mehendi"), id: "enquire" },
       ],
     },
   },
   {
     path: "/services/party-event-mehndi",
-    title: "Party & Event Mehndi",
+    title: "Party & Event Mehendi",
     content: {
-      seo: { title: "Party & Event Mehndi in Delhi | Mehendi Lagwao", description: "Mehndi for sangeet, festivals, birthdays and corporate events in Delhi. Tell us your guest count for a quote.", noindex: false },
+      seo: { title: "Party & Event Mehendi in Delhi | Mehendi Lagwao", description: "Mehendi for sangeet, festivals, birthdays and corporate events in Delhi. Tell us your guest count for a quote.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "Party & Events", heading: "Mehndi that makes the celebration", text: "Elegant, quick designs for every guest — at sangeets, mehndi nights, festivals, birthdays and corporate events.", image: art(4), imageAlt: PLACEHOLDER, ctaLabel: "Get an event quote", ctaHref: "#enquire", secondaryLabel: "", secondaryHref: "" }),
+        sec("Hero", { eyebrow: "Party & Events", heading: "Mehendi that makes the celebration", text: "Elegant, quick designs for every guest — at sangeets, mehendi nights, festivals, birthdays and corporate events.", image: art(4), imageAlt: PLACEHOLDER, ctaLabel: "Get an event quote", ctaHref: "#enquire", secondaryLabel: "", secondaryHref: "" }),
         sec("ServiceGrid", { eyebrow: "Occasions", heading: "Perfect for", intro: "", items: [
-          { title: "Sangeet & mehndi nights", text: "Guest designs that keep the queue moving and the photos beautiful.", image: "", imageAlt: "", href: "" },
+          { title: "Sangeet & mehendi nights", text: "Guest designs that keep the queue moving and the photos beautiful.", image: "", imageAlt: "", href: "" },
           { title: "Festivals", text: "Teej, Karva Chauth, Eid and Diwali celebrations.", image: "", imageAlt: "", href: "" },
           { title: "Birthdays & get-togethers", text: "A memorable activity for friends and family.", image: "", imageAlt: "", href: "" },
           { title: "Corporate events", text: "A cultural touch for office celebrations and brand events.", image: "", imageAlt: "", href: "" },
@@ -167,7 +167,7 @@ const PAGES: SeedPage[] = [
     path: "/portfolio",
     title: "Portfolio",
     content: {
-      seo: { title: "Mehandi Portfolio | Bridal, Arabic, Events | Mehendi Lagwao", description: "Browse bridal, Arabic, event, traditional and contemporary mehandi designs.", noindex: false },
+      seo: { title: "Mehendi Portfolio | Bridal, Arabic, Events | Mehendi Lagwao", description: "Browse bridal, Arabic, event, traditional and contemporary mehendi designs.", noindex: false },
       sections: [
         sec("PortfolioGrid", { eyebrow: "Portfolio", heading: "Our gallery", intro: "Browse by style. Found something you love? Enquire about a similar design.", showFilters: "yes", ctaLabel: "", ctaHref: "", items: PORTFOLIO }),
         sec("CTA", { heading: "Love a design?", text: "Send us an enquiry and mention the design — we will tailor it to you.", ctaLabel: "Enquire now", ctaHref: "/contact" }),
@@ -178,9 +178,9 @@ const PAGES: SeedPage[] = [
     path: "/contact",
     title: "Contact",
     content: {
-      seo: { title: "Contact & Book | Mehendi Lagwao", description: "Enquire about bridal, party, Arabic or contemporary mehandi in Delhi. Call +91 98185 00471 or send an enquiry.", noindex: false },
+      seo: { title: "Contact & Book | Mehendi Lagwao", description: "Enquire about bridal, party, Arabic or contemporary mehendi in Delhi. Call +91 98185 00471 or send an enquiry.", noindex: false },
       sections: [
-        sec("ContactForm", { eyebrow: "Get in touch", heading: "Book your appointment", text: "Book your appointment today for beautiful Mehandi designs. Send an enquiry and we will reply within working hours to discuss your design, availability and quote.", defaultService: "", showContactDetails: "yes" }),
+        sec("ContactForm", { eyebrow: "Get in touch", heading: "Book your appointment", text: "Book your appointment today for beautiful Mehendi designs. Send an enquiry and we will reply within working hours to discuss your design, availability and quote.", defaultService: "", showContactDetails: "yes" }),
         sec("FAQ", { eyebrow: "Before you enquire", heading: "Quick answers", items: GENERAL_FAQ.slice(0, 3) }),
       ],
     },
@@ -189,7 +189,7 @@ const PAGES: SeedPage[] = [
     path: "/pricing-and-booking",
     title: "Pricing & Booking",
     content: {
-      seo: { title: "Pricing & Booking | Mehendi Lagwao", description: "How mehandi quotes work: what affects the price and how booking is confirmed.", noindex: false },
+      seo: { title: "Pricing & Booking | Mehendi Lagwao", description: "How mehendi quotes work: what affects the price and how booking is confirmed.", noindex: false },
       sections: [
         sec("Hero", { eyebrow: "Pricing & booking", heading: "Clear quotes, tailored to you", text: "Every celebration is different, so we quote after understanding what you need.", image: "", imageAlt: "", ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "", secondaryHref: "" }),
         sec("TextImage", { eyebrow: "What affects the price", heading: "Quote factors", body: "- Coverage: hands only, up to elbows, feet\n- Design complexity and personal motifs\n- Number of people and artists needed\n- Date, timing and travel to your venue\n\n", quote: "", image: art(9), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
@@ -206,10 +206,10 @@ const PAGES: SeedPage[] = [
     path: "/faq",
     title: "FAQ",
     content: {
-      seo: { title: "Mehandi FAQ | Mehendi Lagwao", description: "Answers about booking, travel, colour, aftercare and our services.", noindex: false },
+      seo: { title: "Mehendi FAQ | Mehendi Lagwao", description: "Answers about booking, travel, colour, aftercare and our services.", noindex: false },
       sections: [
         sec("FAQ", { eyebrow: "FAQ", heading: "Frequently asked questions", items: GENERAL_FAQ }),
-        sec("FAQ", { eyebrow: "Aftercare", heading: "Caring for your mehandi", items: [
+        sec("FAQ", { eyebrow: "Aftercare", heading: "Caring for your mehendi", items: [
           { q: "When should I remove the paste?", a: "Leave it on as long as comfortable, ideally several hours, then scrape off — do not wash it off." },
           { q: "Why is my colour light at first?", a: "Natural henna starts orange and deepens over the next 24–48 hours." },
         ] }),
@@ -225,7 +225,7 @@ const PAGES: SeedPage[] = [
 export function seed(d: DatabaseSync) {
   const users = d.prepare("SELECT COUNT(*) AS c FROM users").get() as { c: number };
   if (users.c === 0) {
-    const pw = process.env.SEED_PASSWORD || (process.env.NODE_ENV === "production" ? "" : "mehandi-dev-2026");
+    const pw = process.env.SEED_PASSWORD || (process.env.NODE_ENV === "production" ? "" : "mehendi-dev-2026");
     if (!pw) throw new Error("Set SEED_PASSWORD before the first production start.");
     const ins = d.prepare("INSERT INTO users (email, name, password_hash, role) VALUES (?, ?, ?, ?)");
     ins.run("admin@mehandilagwao.local", "Site Admin", hashPassword(pw), "admin");

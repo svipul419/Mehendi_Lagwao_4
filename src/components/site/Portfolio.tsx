@@ -6,7 +6,7 @@ import { srcSet } from "@/lib/img";
 export type Design = { title: string; category: string; image: string; alt: string; video?: string; description: string };
 
 const SERVICE_FOR: Record<string, string> = {
-  Bridal: "Bridal Mehandi",
+  Bridal: "Bridal Mehendi",
   Events: "Party & Events",
   Arabic: "Arabic Designs",
   Contemporary: "Contemporary Art",

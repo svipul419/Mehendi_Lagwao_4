@@ -28,7 +28,7 @@ export const DEFAULT_SETTINGS: Settings = {
   facebook: "https://www.facebook.com/mehandilagwaostudio",
   youtube: "https://www.youtube.com/@AmanGuptaArtistVlogger",
   footerText:
-    "Rooted in tradition and elevated through artistry, we craft Mehandi experiences that become timeless memories of your most cherished celebrations.",
+    "Rooted in tradition and elevated through artistry, we craft Mehendi experiences that become timeless memories of your most cherished celebrations.",
   nav: [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },

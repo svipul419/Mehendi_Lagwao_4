@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
 
-const SERVICES = ["Bridal Mehandi", "Party & Events", "Arabic Designs", "Contemporary Art", "Not sure yet"];
+const SERVICES = ["Bridal Mehendi", "Party & Events", "Arabic Designs", "Contemporary Art", "Not sure yet"];
 const newKey = () => globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 
 type Props = { defaultService: string; design: string; sourcePath: string; phone: string; hours: string };
@@ -69,7 +69,7 @@ export default function InquiryForm({ defaultService, design, sourcePath, phone,
     "aria-describedby": errors[name] ? `e-${name}` : undefined,
   });
   const err = (name: string) => errors[name] && <span id={`e-${name}`} className="field-err">{errors[name]}</span>;
-  const needsDate = service === "Bridal Mehandi" || service === "Party & Events";
+  const needsDate = service === "Bridal Mehendi" || service === "Party & Events";
 
   return (
     <form ref={formRef} className="form-card" onSubmit={onSubmit} noValidate>

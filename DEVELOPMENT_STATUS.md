@@ -4,41 +4,49 @@ Permanent progress record. A feature counts as done only after it has been run o
 
 ## Repository
 - GitHub: https://github.com/svipul419/Mehendi_Lagwao_2 (branch `main`)
-- Latest pushed commit: see `git log` (security headers commit)
-- Pushed commit: `bb296da` (merge with remote initial commit; remote had only README.md)
-- Previous: `6653cc5` copy cleanup, `0fe7bd3` status file, `6b0c783` static site and clips
+- Latest pushed commit: see `git log -1` (this file is updated with each push)
+
+## Six issues (root causes from docs/review/design-critique.md)
+The user has not named the six issues. This list uses the six root causes in the design critique, the only list of six in the repo. Confirm or correct it.
+
+| # | Root cause | Status |
+|---|---|---|
+| 1 | Stills not from the films' lamplit world; one global saturate/sepia filter | **Not done.** Needs curation and offline grading of a hero-grade still set. |
+| 2 | Draft and internal copy live | **Done.** Bracketed draft notes, FAQ answers with unverified lead-time and travel claims, the "no hidden extras" promise, the unapproved price placeholder and bullet-list business claims removed. Checked on rendered pages: none remain. |
+| 3 | Signature (portrait and story) hidden | **Not done.** Hero copy is protected; the chapter label for the portrait photo still reads "Contemporary Art". |
+| 4 | Inner pages leave the world (plain dark, stock components) | **Not done.** |
+| 5 | Mid-scroll states look broken (staggered word rise, overlapping captions) | **Not done.** The word-stagger CSS is shared with hero titles, which are protected; needs a scoped change. |
+| 6 | System drift | **Partly done.** Spelling is now "Mehendi" in all visible copy (titles, service options, portfolio label, settings text). Slugs `bridal-mehndi`, `party-event-mehndi`, the email domain `mehandilagwao.com` and social handles are kept on purpose. Accent is one copper (`--gold` already aliases copper). **Not done:** ghost-only buttons, four left edges, mixed service taxonomies. |
+
+Also done: `.sx-shot` corners squared (services chapter photos).
 
 ## Verified (with evidence)
 | Item | Evidence |
 |---|---|
-| Typecheck, lint | `tsc --noEmit` and `eslint src scripts` both exit 0 |
+| Typecheck, lint | `tsc --noEmit` and `eslint src scripts next.config.ts` exit 0 |
 | Tests | `npm test`: 15 pass, 0 fail |
 | Static production build | `NEXT_PUBLIC_STATIC_SITE=1 next build` exit 0 |
-| Public routes | `/`, `/about`, `/contact`, `/portfolio`, `/services/bridal-mehndi`, `/services/party-event-mehndi`, `/faq` return 200 |
-| Staff routes blocked on static build | `/admin` and `/api/public/v1/inquiries` return 404 |
-| Draft copy removed from public pages | 0 hits for "Draft copy", "Fixed package", "no hidden extras" on all seven routes above (fresh server) |
-| Browser QA baseline, 12 pages × 3 widths | 36 page views, 0 console errors, 0 failed requests, 0 broken images, 0 horizontal overflow (run before the copy cleanup) |
-| New client clips integrated | MP4 + WebM (new clips) + posters; media map applied |
-| Clean clone from GitHub (`6ab1163`) | npm ci, lint, tsc, 15 tests and static build all pass in a fresh clone |
-| Browser QA after copy cleanup and headers | 36 page views, 0 issues (before cleanup: also 0) |
-| Security headers on public site | X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy present on `/` via curl |
+| Clean clone from GitHub (`6ab1163`) | install, lint, typecheck, tests and static build all pass |
+| Public routes | `/`, `/about`, `/contact`, `/portfolio`, `/services/bridal-mehndi`, `/services/party-event-mehndi`, `/faq` return 200; `/admin` and the enquiry API return 404 on the static build |
+| Security headers on public site | X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy and Permissions-Policy present (curl) |
+| Browser QA, 12 pages × 3 widths | 36 page views, 0 issues (console errors, failed requests, broken images, horizontal overflow) — run after the copy cleanup, after the headers, and after the spelling change |
 | Secrets scan of tracked files | no .env, .db, key or API-key patterns tracked |
 
-## Not done
-| Item | Status / blocker |
+## Not done (full list)
+| Item | Status |
 |---|---|
-| Full redesign of 12 pages | Not started beyond media integration. Root causes in `docs/review/design-critique.md` still open. |
-| Security findings in `docs/SITE-AUDIT.md` (13) | Not fixed. The admin/backend path is switched off on the static deployment, so these affect the admin app, not the public site. |
-| "Six previously identified issues" | Not defined in any repo file. Needs the user to name them. |
-| Admin dashboard end-to-end test | Not run in this pass. |
-| Vercel preview | **Blocked.** The Vercel team `stratlabsin-4402s-projects` already has a project named `mehendi-lagwao` linked to a different repo (`stratlabsin-byte/mehendi-marketplace`) with live production on `mehendi-lagwao.vercel.app`. Deploying or relinking it would affect that other codebase, so nothing was done to it. A new project is needed for `Mehendi_Lagwao_2`. |
-| Production deployment | Not done. Requires the preview to be verified first. |
-| Vercel size/limit check | Not verified against current Vercel docs. Media in repo is ~120 MB including duplicates (`media/new` and `public/media/new`). |
-| Tablet/mobile checks of video modal and WhatsApp/phone links | Not run in this pass. |
+| Full redesign of 12 pages | Not done beyond media integration and the items above. |
+| 13 security findings in docs/SITE-AUDIT.md | Not fixed. Most concern the admin app, which the static deployment switches off. Only the public-site headers were added. |
+| Admin dashboard end-to-end test | Not run. |
+| Tablet and mobile check of video modal and WhatsApp/phone links | Not run. |
+| Vercel size and plan limits | Not verified against current Vercel docs. Repo media is ~120 MB including duplicates (`media/new` and `public/media/new`). |
+| Vercel deployment | Not done by the assistant. Deployment is handled by the user (steps given in the chat). |
 
-## Needed from you
-1. Confirm the Vercel plan. Should a NEW project be created for `Mehendi_Lagwao_2` (e.g. `mehendi-lagwao-2`), or should the existing `mehendi-lagwao` project be used? The existing one serves another repo and is live, so I would not touch it.
-2. Confirm the Vercel GitHub app can access `svipul419/Mehendi_Lagwao_2`.
-3. Name the "six issues" to fix.
-4. Supply the real artist biography, service inclusions, and service areas. The draft lines were removed, so these pages now show less text.
-5. Confirm the WhatsApp number (currently the phone number in settings is used).
+## Vercel
+- The Vercel team `stratlabsin-4402s-projects` already has a project named `mehendi-lagwao`, linked to a different repo (`stratlabsin-byte/mehendi-marketplace`) and live on `mehendi-lagwao.vercel.app`. Do not deploy to it or relink it for this repo.
+
+## Needed from the user
+1. Confirm the six issues (or name the correct six).
+2. Real artist biography, service inclusions and service areas. Draft lines were removed, so some pages now show less text.
+3. WhatsApp number to use, once confirmed.
+4. Decide whether to keep the duplicate media folder (`media/new`) in the repo.
