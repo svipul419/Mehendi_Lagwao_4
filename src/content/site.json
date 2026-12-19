@@ -113,31 +113,35 @@
                 {
                   "title": "Bridal Mehendi",
                   "text": "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.",
-                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
-                  "imageAlt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
-                  "href": "/services/bridal-mehndi"
+                  "image": "/video/bridal-ceremony-home.webp",
+                  "imageAlt": "A bride's hands and feet being decorated at home, her family gathered round under a flower arch",
+                  "href": "/services/bridal-mehndi",
+                  "video": "/video/bridal-ceremony-home.mp4"
                 },
                 {
                   "title": "Party & Events",
                   "text": "Sangeet, mehendi nights, festivals and corporate celebrations — quick, elegant designs for every guest.",
-                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
-                  "imageAlt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
-                  "href": "/services/party-event-mehndi"
+                  "image": "/video/party-flower-arch.webp",
+                  "imageAlt": "The artist applying mehendi to a guest in a red lehenga beneath a flower arch at an evening party",
+                  "href": "/services/party-event-mehndi",
+                  "video": "/video/party-flower-arch.mp4"
                 },
                 {
                   "title": "Arabic Designs",
                   "text": "Bold, flowing florals with graceful negative space. Striking on their own or paired with minimal jewellery.",
-                  "image": "/media/624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
-                  "imageAlt": "Woman showing both palms with bold Arabic-style floral mehendi",
-                  "href": "/contact?service=Arabic%20Designs"
+                  "image": "/video/arabic-palms-candlelit.webp",
+                  "imageAlt": "A woman holding up hands decorated with bold Arabic floral mehendi",
+                  "href": "/contact?service=Arabic%20Designs",
+                  "video": "/video/arabic-palms-candlelit.mp4"
                 },
                 {
                   "title": "Contemporary Art",
                   "text": "Minimal lines, geometric forms and modern placements for those who want something new.",
                   "image": "/media/new/black-canvas-mandala.webp",
-                  "imageAlt": "Artist drawing a woman's portrait in mehendi on a palm",
+                  "imageAlt": "An artist painting a white mandala on a black canvas outdoors",
                   "href": "/contact?service=Contemporary%20Art",
-                  "alt": "Mandala painted in white on a black canvas"
+                  "alt": "Mandala painted in white on a black canvas",
+                  "video": "/media/new/black-canvas-mandala.mp4"
                 }
               ]
             }
@@ -150,11 +154,12 @@
               "heading": "Every curve tells a story",
               "body": "Rooted in tradition and elevated through artistry, we craft Mehendi experiences that become timeless memories of your most cherished celebrations.\n\nOur signature is portrait and story mehendi: a face, a couple or your whole wedding day, drawn freehand on the palm.",
               "quote": "Every curve tells a story, every detail holds meaning.",
-              "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
-              "imageAlt": "Artist applying mehendi to a client seated on a sofa at home",
+              "image": "/video/home-session-palm.webp",
+              "imageAlt": "A client at home smiling as the mehendi on her palm is finished",
               "imageSide": "left",
               "ctaLabel": "Meet the artist",
-              "ctaHref": "/about"
+              "ctaHref": "/about",
+              "video": "/video/home-session-palm.mp4"
             }
           },
           {
@@ -166,28 +171,33 @@
               "items": [
                 {
                   "word": "the bride",
-                  "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
-                  "imageAlt": "A bride holding up her hennaed hands"
+                  "image": "/video/bride-hands-to-face.webp",
+                  "imageAlt": "A woman holding both hands, covered in fine mehendi, in front of her face",
+                  "video": "/video/bride-hands-to-face.mp4"
                 },
                 {
                   "word": "the sangeet",
-                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
-                  "imageAlt": "Guests having mehendi applied at a ceremony"
+                  "image": "/video/stage-ceremony.webp",
+                  "imageAlt": "The artist applying mehendi to a guest seated on a flower-decked stage",
+                  "video": "/video/stage-ceremony.mp4"
                 },
                 {
                   "word": "Karva Chauth",
-                  "image": "/media/0d6664e6-f474-45c1-8f13-6908a430b1ff.webp",
-                  "imageAlt": "Twin mandala palms"
+                  "image": "/video/peacock-palm-pair.webp",
+                  "imageAlt": "The artist drawing a peacock on one palm beside a finished floral palm",
+                  "video": "/video/peacock-palm-pair.mp4"
                 },
                 {
                   "word": "Eid",
-                  "image": "/media/d74aba36-d8b6-4211-8391-193ac6343a4d.webp",
-                  "imageAlt": "Arabic floral mehendi"
+                  "image": "/video/arabic-hand-lamp.webp",
+                  "imageAlt": "A hand with bold floral mehendi turning beneath a glowing glass lamp",
+                  "video": "/video/arabic-hand-lamp.mp4"
                 },
                 {
                   "word": "a portrait of you",
-                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
-                  "imageAlt": "A portrait drawn in mehendi on a palm"
+                  "image": "/video/portrait-back-hand.webp",
+                  "imageAlt": "A woman's portrait being drawn in mehendi on the back of a hand",
+                  "video": "/video/portrait-back-hand.mp4"
                 }
               ]
             }
@@ -286,8 +296,8 @@
             "hidden": false,
             "data": {
               "heading": "Kind words",
-              "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
-              "imageAlt": "A bride holding up her hennaed hands",
+              "image": "/video/wedding-moments.webp",
+              "imageAlt": "Bridal hands with mehendi in wedding moments: raised palms, rose petals and lamplight",
               "items": [
                 {
                   "quote": "The bridal Mehendi was absolutely stunning! Every detail was perfect.",
@@ -305,7 +315,8 @@
                   "quote": "Beautiful designs and flawless execution. Our events feel incomplete without their Mehendi artistry.",
                   "author": "Event Organizer"
                 }
-              ]
+              ],
+              "video": "/video/wedding-moments.mp4"
             }
           },
           {
@@ -335,8 +346,9 @@
               "text": "Tell us the date and the style you love.",
               "ctaLabel": "Enquire",
               "ctaHref": "/contact",
-              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+              "image": "/video/monument-session.webp",
+              "imageAlt": "The artist applying mehendi to a client seated on the grass in front of a red-stone Mughal tomb",
+              "video": "/video/monument-session.mp4"
             }
           }
         ]
@@ -378,11 +390,12 @@
               "heading": "Tradition, drawn by hand",
               "body": "We combine time-honoured motifs with a modern eye for placement and balance.",
               "quote": "Every curve tells a story, every detail holds meaning.",
-              "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
-              "imageAlt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
+              "image": "/video/hand-on-cushion.webp",
+              "imageAlt": "A hand with bold floral mehendi resting on a dark cushion",
               "imageSide": "right",
               "ctaLabel": "",
-              "ctaHref": ""
+              "ctaHref": "",
+              "video": "/video/hand-on-cushion.mp4"
             }
           },
           {
@@ -453,8 +466,9 @@
               "text": "Share your date and ideas; we reply within working hours.",
               "ctaLabel": "Enquire",
               "ctaHref": "/contact",
-              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+              "image": "/video/arm-panorama.webp",
+              "imageAlt": "A full arm of elephant-and-palanquin bridal mehendi, filmed slowly along its length",
+              "video": "/video/arm-panorama.mp4"
             }
           }
         ]
@@ -480,8 +494,9 @@
               "text": "Book your appointment today for beautiful Mehendi designs. Send an enquiry and we will reply within working hours to discuss your design, availability and quote.",
               "defaultService": "",
               "showContactDetails": "yes",
-              "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
-              "imageAlt": "Artist applying mehendi to a client seated on a sofa at home"
+              "image": "/video/studio-stations.webp",
+              "imageAlt": "The studio's mirrored work stations with the monogram on the wall",
+              "video": "/video/studio-stations.mp4"
             }
           },
           {
@@ -581,8 +596,9 @@
               "text": "Call us or send an enquiry; we are happy to help.",
               "ctaLabel": "Contact",
               "ctaHref": "/contact",
-              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+              "image": "/video/monument-session.webp",
+              "imageAlt": "The artist applying mehendi to a client seated on the grass in front of a red-stone Mughal tomb",
+              "video": "/video/monument-session.mp4"
             }
           }
         ]
@@ -629,17 +645,17 @@
                 {
                   "title": "Elbow-length bridal arms",
                   "category": "Bridal",
-                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
-                  "alt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
-                  "video": "",
+                  "image": "/video/bride-hands-cushion.webp",
+                  "alt": "Forearms and hands covered in full bridal mehendi, resting on a cushion",
+                  "video": "/video/bride-hands-cushion.mp4",
                   "description": "Full-coverage bridal mehendi with checks, florals and mandala bands."
                 },
                 {
                   "title": "Bridal feet",
                   "category": "Bridal",
-                  "image": "/media/6ca109e8-dd1a-4a79-8aa4-922a68403cb3.webp",
-                  "alt": "Bride's feet decorated with intricate mehendi and red nail polish",
-                  "video": "",
+                  "image": "/video/bridal-feet.webp",
+                  "alt": "Both feet decorated with intricate bridal mehendi, resting on a gold cushion",
+                  "video": "/video/bridal-feet.mp4",
                   "description": "Matching bridal feet with lattice work and floral borders."
                 },
                 {
@@ -685,9 +701,9 @@
                 {
                   "title": "Twin mandala palms",
                   "category": "Traditional",
-                  "image": "/media/0d6664e6-f474-45c1-8f13-6908a430b1ff.webp",
-                  "alt": "Two palms with matching traditional mandala mehendi",
-                  "video": "",
+                  "image": "/video/peacock-palm-pair.webp",
+                  "alt": "The artist drawing a peacock on one palm beside a finished floral palm",
+                  "video": "/video/peacock-palm-pair.mp4",
                   "description": "Classic centred mandalas with fingertip detailing."
                 },
                 {
@@ -717,9 +733,9 @@
                 {
                   "title": "Portrait mehendi",
                   "category": "Contemporary",
-                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
-                  "alt": "Artist drawing a woman's portrait in mehendi on a palm",
-                  "video": "",
+                  "image": "/video/portrait-back-hand.webp",
+                  "alt": "A woman's portrait being drawn in mehendi on the back of a hand",
+                  "video": "/video/portrait-back-hand.mp4",
                   "description": "Portrait mehendi — a likeness drawn freehand in henna."
                 },
                 {
@@ -733,33 +749,33 @@
                 {
                   "title": "Celebration laughs",
                   "category": "Events",
-                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
-                  "alt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
-                  "video": "",
+                  "image": "/video/party-flower-arch.webp",
+                  "alt": "The artist applying mehendi to a guest in a red lehenga beneath a flower arch at an evening party",
+                  "video": "/video/party-flower-arch.mp4",
                   "description": "Relaxed, joyful sessions that become part of the celebration."
                 },
                 {
                   "title": "Mehendi ceremony",
                   "category": "Events",
-                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
-                  "alt": "Artist applying mehendi to a seated guest at a decorated mehendi ceremony",
-                  "video": "",
+                  "image": "/video/stage-ceremony.webp",
+                  "alt": "The artist applying mehendi to a guest seated on a flower-decked stage",
+                  "video": "/video/stage-ceremony.mp4",
                   "description": "Mehendi ceremony set-ups with guests seated comfortably."
                 },
                 {
                   "title": "Garden mehendi",
                   "category": "Events",
-                  "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-                  "alt": "Artist applying mehendi to a smiling woman wearing a flower crown",
-                  "video": "",
+                  "image": "/video/monument-session.webp",
+                  "alt": "The artist applying mehendi to a client seated on the grass in front of a red-stone Mughal tomb",
+                  "video": "/video/monument-session.mp4",
                   "description": "Daytime garden mehendi for the bride's friends and family."
                 },
                 {
                   "title": "At-home session",
                   "category": "Events",
-                  "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
-                  "alt": "Artist applying mehendi to a client seated on a sofa at home",
-                  "video": "",
+                  "image": "/video/home-session-palm.webp",
+                  "alt": "A client at home smiling as the mehendi on her palm is finished",
+                  "video": "/video/home-session-palm.mp4",
                   "description": "We come to you — home sessions across Delhi."
                 },
                 {
@@ -773,9 +789,9 @@
                 {
                   "title": "Home service",
                   "category": "Events",
-                  "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
-                  "alt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
-                  "video": "",
+                  "image": "/video/hand-on-cushion.webp",
+                  "alt": "A hand with bold floral mehendi resting on a dark cushion",
+                  "video": "/video/hand-on-cushion.mp4",
                   "description": "Careful, unhurried application in the comfort of home."
                 },
                 {
@@ -806,8 +822,9 @@
               "text": "Mention it in your enquiry and we will tailor it to you.",
               "ctaLabel": "Enquire",
               "ctaHref": "/contact",
-              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+              "image": "/video/arm-panorama.webp",
+              "imageAlt": "A full arm of elephant-and-palanquin bridal mehendi, filmed slowly along its length",
+              "video": "/video/arm-panorama.mp4"
             }
           }
         ]
@@ -849,11 +866,12 @@
               "heading": "What shapes your quote",
               "body": "",
               "quote": "",
-              "image": "/media/e4dd3352-5941-439e-b90b-cbc6b539a64d.webp",
-              "imageAlt": "Artist's cone finishing a detailed mandala on a forearm",
+              "image": "/video/peacock-arm.webp",
+              "imageAlt": "A henna cone drawing a detailed peacock on a forearm",
               "imageSide": "right",
               "ctaLabel": "",
-              "ctaHref": ""
+              "ctaHref": "",
+              "video": "/video/peacock-arm.mp4"
             }
           },
           {
@@ -909,8 +927,9 @@
               "text": "It takes a minute to send your details.",
               "ctaLabel": "Enquire",
               "ctaHref": "/contact",
-              "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-              "imageAlt": "The artist drawing mehendi on a bride's arm in a garden"
+              "image": "/video/bridal-feet.webp",
+              "imageAlt": "Both feet decorated with intricate bridal mehendi, resting on a gold cushion",
+              "video": "/video/bridal-feet.mp4"
             }
           }
         ]
@@ -979,30 +998,34 @@
                 {
                   "title": "Bridal Mehendi",
                   "text": "Full bridal hands and feet with personal motifs — names, wedding stories and heirloom patterns woven into fine detail.",
-                  "image": "/media/c13e398a-2b72-4cf1-941d-070b2b6ec83f.webp",
-                  "imageAlt": "Both arms raised showing dense bridal mehendi from fingertips to elbows against a colourful backdrop",
-                  "href": "/services/bridal-mehndi"
+                  "image": "/video/bridal-ceremony-home.webp",
+                  "imageAlt": "A bride's hands and feet being decorated at home, her family gathered round under a flower arch",
+                  "href": "/services/bridal-mehndi",
+                  "video": "/video/bridal-ceremony-home.mp4"
                 },
                 {
                   "title": "Party & Events",
                   "text": "Sangeet, mehendi nights, festivals and corporate celebrations — quick, elegant designs for every guest.",
-                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
-                  "imageAlt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
-                  "href": "/services/party-event-mehndi"
+                  "image": "/video/party-flower-arch.webp",
+                  "imageAlt": "The artist applying mehendi to a guest in a red lehenga beneath a flower arch at an evening party",
+                  "href": "/services/party-event-mehndi",
+                  "video": "/video/party-flower-arch.mp4"
                 },
                 {
                   "title": "Arabic Designs",
                   "text": "Bold, flowing florals with graceful negative space. Striking on their own or paired with minimal jewellery.",
-                  "image": "/media/624ab17b-8bde-4141-81b1-bfc7f26358fd.webp",
-                  "imageAlt": "Woman showing both palms with bold Arabic-style floral mehendi",
-                  "href": "/contact?service=Arabic%20Designs"
+                  "image": "/video/arabic-palms-candlelit.webp",
+                  "imageAlt": "A woman holding up hands decorated with bold Arabic floral mehendi",
+                  "href": "/contact?service=Arabic%20Designs",
+                  "video": "/video/arabic-palms-candlelit.mp4"
                 },
                 {
                   "title": "Contemporary Art",
                   "text": "Minimal lines, geometric forms and modern placements for those who want something new.",
-                  "image": "/media/789de465-f7d2-434a-b473-ffaa1e48bb15.webp",
-                  "imageAlt": "Artist drawing a woman's portrait in mehendi on a palm",
-                  "href": "/contact?service=Contemporary%20Art"
+                  "image": "/video/minimal-vine.webp",
+                  "imageAlt": "The artist drawing a fine, minimal vine across the back of a hand",
+                  "href": "/contact?service=Contemporary%20Art",
+                  "video": "/video/minimal-vine.mp4"
                 }
               ]
             }
@@ -1015,11 +1038,12 @@
               "heading": "Not sure which style?",
               "body": "",
               "quote": "",
-              "image": "/media/a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp",
-              "imageAlt": "Backs of both hands with detailed bridal mehendi in lattice and floral patterns",
+              "image": "/video/peacock-palm-pair.webp",
+              "imageAlt": "The artist drawing a peacock on one palm beside a finished floral palm",
               "imageSide": "right",
               "ctaLabel": "See examples",
-              "ctaHref": "/portfolio"
+              "ctaHref": "/portfolio",
+              "video": "/video/peacock-palm-pair.mp4"
             }
           },
           {
@@ -1099,11 +1123,12 @@
               "heading": "Your story, in henna",
               "body": "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.",
               "quote": "",
-              "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
-              "imageAlt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
+              "image": "/video/wedding-story-arm.webp",
+              "imageAlt": "A forearm in bridal mehendi showing a bride and groom among patterned bands",
               "imageSide": "left",
               "ctaLabel": "",
-              "ctaHref": ""
+              "ctaHref": "",
+              "video": "/video/wedding-story-arm.mp4"
             }
           },
           {
@@ -1154,9 +1179,9 @@
                 {
                   "title": "Bridal hands, framed",
                   "category": "Bridal",
-                  "image": "/media/f65fa483-5cd9-4b82-b7bf-abc5c6a0141f.webp",
-                  "alt": "Bride holding both mehendi-covered hands beside her face",
-                  "video": "",
+                  "image": "/video/bride-hands-to-face.webp",
+                  "alt": "A woman holding both hands, covered in fine mehendi, in front of her face",
+                  "video": "/video/bride-hands-to-face.mp4",
                   "description": "Front and back of the hands in matching traditional bridal patterns."
                 },
                 {
@@ -1170,9 +1195,9 @@
                 {
                   "title": "Bridal feet",
                   "category": "Bridal",
-                  "image": "/media/6ca109e8-dd1a-4a79-8aa4-922a68403cb3.webp",
-                  "alt": "Bride's feet decorated with intricate mehendi and red nail polish",
-                  "video": "",
+                  "image": "/video/bridal-feet.webp",
+                  "alt": "Both feet decorated with intricate bridal mehendi, resting on a gold cushion",
+                  "video": "/video/bridal-feet.mp4",
                   "description": "Matching bridal feet with lattice work and floral borders."
                 },
                 {
@@ -1340,33 +1365,33 @@
                 {
                   "title": "Celebration laughs",
                   "category": "Events",
-                  "image": "/media/f673f0ff-d5f8-4544-ac77-59a50d657242.webp",
-                  "alt": "Artist sharing a laugh with a guest while applying mehendi at an evening celebration",
-                  "video": "",
+                  "image": "/video/party-flower-arch.webp",
+                  "alt": "The artist applying mehendi to a guest in a red lehenga beneath a flower arch at an evening party",
+                  "video": "/video/party-flower-arch.mp4",
                   "description": "Relaxed, joyful sessions that become part of the celebration."
                 },
                 {
                   "title": "Mehendi ceremony",
                   "category": "Events",
-                  "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
-                  "alt": "Artist applying mehendi to a seated guest at a decorated mehendi ceremony",
-                  "video": "",
+                  "image": "/video/stage-ceremony.webp",
+                  "alt": "The artist applying mehendi to a guest seated on a flower-decked stage",
+                  "video": "/video/stage-ceremony.mp4",
                   "description": "Mehendi ceremony set-ups with guests seated comfortably."
                 },
                 {
                   "title": "Garden mehendi",
                   "category": "Events",
-                  "image": "/media/9860ca1d-00a4-42b1-991c-1e595bd5fb13.webp",
-                  "alt": "Artist applying mehendi to a smiling woman wearing a flower crown",
-                  "video": "",
+                  "image": "/video/monument-session.webp",
+                  "alt": "The artist applying mehendi to a client seated on the grass in front of a red-stone Mughal tomb",
+                  "video": "/video/monument-session.mp4",
                   "description": "Daytime garden mehendi for the bride's friends and family."
                 },
                 {
                   "title": "At-home session",
                   "category": "Events",
-                  "image": "/media/5bf15ad4-00cf-41aa-8ea3-7b24f46badc3.webp",
-                  "alt": "Artist applying mehendi to a client seated on a sofa at home",
-                  "video": "",
+                  "image": "/video/home-session-palm.webp",
+                  "alt": "A client at home smiling as the mehendi on her palm is finished",
+                  "video": "/video/home-session-palm.mp4",
                   "description": "We come to you — home sessions across Delhi."
                 },
                 {
@@ -1380,9 +1405,9 @@
                 {
                   "title": "Home service",
                   "category": "Events",
-                  "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
-                  "alt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
-                  "video": "",
+                  "image": "/video/hand-on-cushion.webp",
+                  "alt": "A hand with bold floral mehendi resting on a dark cushion",
+                  "video": "/video/hand-on-cushion.mp4",
                   "description": "Careful, unhurried application in the comfort of home."
                 },
                 {
