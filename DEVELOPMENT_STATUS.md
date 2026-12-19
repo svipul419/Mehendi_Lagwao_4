@@ -1,32 +1,41 @@
 # Development status — Mehendi Lagwao
 
-Permanent progress record. Update it with every verified change. A feature is "done" only after it has been run and checked in a browser or by a test.
+Permanent progress record. A feature counts as done only after it has been run or checked in a browser or test.
 
-## Verified (2026-11-23 → 2026-12-18)
+## Repository
+- GitHub: https://github.com/svipul419/Mehendi_Lagwao_2 (branch `main`)
+- Pushed commit: `bb296da` (merge with remote initial commit; remote had only README.md)
+- Previous: `6653cc5` copy cleanup, `0fe7bd3` status file, `6b0c783` static site and clips
+
+## Verified (with evidence)
 | Item | Evidence |
 |---|---|
-| Static public site builds with `NEXT_PUBLIC_STATIC_SITE=1` | `next build` passed; routes return 200; `/admin`, `/api`, `/preview` return 404 |
-| Typecheck, lint, tests | `tsc --noEmit` clean; `eslint src scripts` clean; `npm test` 15/15 |
-| Browser QA baseline, 12 pages × 3 widths | 36 page views, 0 console errors, 0 failed requests, 0 broken images, 0 horizontal overflow (`docs/qa/` reports, see below) |
-| New client clips integrated | Portfolio tiles and modal use MP4 + WebM (new clips only) + posters; 8 media-map replacements, 3 appends applied |
-| Export workflow | `npm run export:static` writes `src/content/site.json` and `public/media/`; missing media-map targets fail the export |
-| Enquiry form on static site | Replaced by WhatsApp and phone links (no fake submit) |
+| Typecheck, lint | `tsc --noEmit` and `eslint src scripts` both exit 0 |
+| Tests | `npm test`: 15 pass, 0 fail |
+| Static production build | `NEXT_PUBLIC_STATIC_SITE=1 next build` exit 0 |
+| Public routes | `/`, `/about`, `/contact`, `/portfolio`, `/services/bridal-mehndi`, `/services/party-event-mehndi`, `/faq` return 200 |
+| Staff routes blocked on static build | `/admin` and `/api/public/v1/inquiries` return 404 |
+| Draft copy removed from public pages | 0 hits for "Draft copy", "Fixed package", "no hidden extras" on all seven routes above (fresh server) |
+| Browser QA baseline, 12 pages × 3 widths | 36 page views, 0 console errors, 0 failed requests, 0 broken images, 0 horizontal overflow (run before the copy cleanup) |
+| New client clips integrated | MP4 + WebM (new clips) + posters; media map applied |
+| Secrets scan of tracked files | no .env, .db, key or API-key patterns tracked |
 
 ## Not done
-| Item | Blocker / next step |
+| Item | Status / blocker |
 |---|---|
-| Push to GitHub | No git remote; `gh` not logged in. **Needs you:** `gh auth login` and the repo URL (or run `git remote add origin <url>`). |
-| Vercel preview | Vercel CLI not installed; no project linked. **Needs you:** project connection (or link via the Vercel dashboard). |
-| Full redesign of 12 pages | Not started beyond media. Design critique root causes in `docs/review/design-critique.md` remain. |
-| Draft copy on live pages | Eight bracketed "[Draft copy]" lines are published (About, Bridal, Pricing, FAQ). **Needs client copy.** |
-| The "six issues" | Not defined in any repo file. Candidates: `docs/review/design-critique.md` (six root causes) or the 13 findings in `docs/SITE-AUDIT.md`. **Needs your choice.** |
-| Security findings (`docs/SITE-AUDIT.md`) | Open: #1 spoofable enquiry rate limit, #2 lockout by email only, #3 silent failed scheduled publish, #4 non-atomic enquiry save, #5 seed failure leaves empty DB, #6 shared seed password, #7 no clickjacking headers, #8 upload before auth, #9 malformed URL → 500, #10 SITE_URL localhost fallback, #11 review link not revocable, #12 TOTP reuse, #13 login timing leak. |
-| Clean-checkout build | Not yet run. |
-| Vercel deployment limits for ~75 MB media | Not verified against current Vercel docs. |
+| Full redesign of 12 pages | Not started beyond media integration. Root causes in `docs/review/design-critique.md` still open. |
+| Security findings in `docs/SITE-AUDIT.md` (13) | Not fixed. The admin/backend path is switched off on the static deployment, so these affect the admin app, not the public site. |
+| "Six previously identified issues" | Not defined in any repo file. Needs the user to name them. |
+| Admin dashboard end-to-end test | Not run in this pass. |
+| Clean-checkout build from GitHub | Not run. |
+| Vercel preview | **Blocked.** The Vercel team `stratlabsin-4402s-projects` already has a project named `mehendi-lagwao` linked to a different repo (`stratlabsin-byte/mehendi-marketplace`) with live production on `mehendi-lagwao.vercel.app`. Deploying or relinking it would affect that other codebase, so nothing was done to it. A new project is needed for `Mehendi_Lagwao_2`. |
+| Production deployment | Not done. Requires the preview to be verified first. |
+| Vercel size/limit check | Not verified against current Vercel docs. Media in repo is ~120 MB including duplicates (`media/new` and `public/media/new`). |
+| Tablet/mobile checks of video modal and WhatsApp/phone links | Not run in this pass. |
 
-## Known limits
-- Static public site reads a snapshot; admin edits reach it only after `npm run export:static` and a redeploy.
-- The three hero films are re-encoded (H.264, CRF 22); the loader and hero layout are unchanged.
-
-## Test artefacts
-- Browser QA scripts: `scratchpad` only (not committed). Results summarised above.
+## Needed from you
+1. Confirm the Vercel plan. Should a NEW project be created for `Mehendi_Lagwao_2` (e.g. `mehendi-lagwao-2`), or should the existing `mehendi-lagwao` project be used? The existing one serves another repo and is live, so I would not touch it.
+2. Confirm the Vercel GitHub app can access `svipul419/Mehendi_Lagwao_2`.
+3. Name the "six issues" to fix.
+4. Supply the real artist biography, service inclusions, and service areas. The draft lines were removed, so these pages now show less text.
+5. Confirm the WhatsApp number (currently the phone number in settings is used).
