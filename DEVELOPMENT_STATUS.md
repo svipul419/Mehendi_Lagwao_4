@@ -4,6 +4,7 @@ Permanent progress record. A feature counts as done only after it has been run o
 
 ## Repository
 - GitHub: https://github.com/svipul419/Mehendi_Lagwao_2 (branch `main`)
+- Latest pushed commit: see `git log` (security headers commit)
 - Pushed commit: `bb296da` (merge with remote initial commit; remote had only README.md)
 - Previous: `6653cc5` copy cleanup, `0fe7bd3` status file, `6b0c783` static site and clips
 
@@ -18,6 +19,9 @@ Permanent progress record. A feature counts as done only after it has been run o
 | Draft copy removed from public pages | 0 hits for "Draft copy", "Fixed package", "no hidden extras" on all seven routes above (fresh server) |
 | Browser QA baseline, 12 pages × 3 widths | 36 page views, 0 console errors, 0 failed requests, 0 broken images, 0 horizontal overflow (run before the copy cleanup) |
 | New client clips integrated | MP4 + WebM (new clips) + posters; media map applied |
+| Clean clone from GitHub (`6ab1163`) | npm ci, lint, tsc, 15 tests and static build all pass in a fresh clone |
+| Browser QA after copy cleanup and headers | 36 page views, 0 issues (before cleanup: also 0) |
+| Security headers on public site | X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy present on `/` via curl |
 | Secrets scan of tracked files | no .env, .db, key or API-key patterns tracked |
 
 ## Not done
@@ -27,7 +31,6 @@ Permanent progress record. A feature counts as done only after it has been run o
 | Security findings in `docs/SITE-AUDIT.md` (13) | Not fixed. The admin/backend path is switched off on the static deployment, so these affect the admin app, not the public site. |
 | "Six previously identified issues" | Not defined in any repo file. Needs the user to name them. |
 | Admin dashboard end-to-end test | Not run in this pass. |
-| Clean-checkout build from GitHub | Not run. |
 | Vercel preview | **Blocked.** The Vercel team `stratlabsin-4402s-projects` already has a project named `mehendi-lagwao` linked to a different repo (`stratlabsin-byte/mehendi-marketplace`) with live production on `mehendi-lagwao.vercel.app`. Deploying or relinking it would affect that other codebase, so nothing was done to it. A new project is needed for `Mehendi_Lagwao_2`. |
 | Production deployment | Not done. Requires the preview to be verified first. |
 | Vercel size/limit check | Not verified against current Vercel docs. Media in repo is ~120 MB including duplicates (`media/new` and `public/media/new`). |
