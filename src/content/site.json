@@ -316,14 +316,6 @@
               "heading": "Before you enquire",
               "items": [
                 {
-                  "q": "How far in advance should I book?",
-                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
-                },
-                {
-                  "q": "Do you travel to venues and homes?",
-                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
-                },
-                {
                   "q": "Is submitting the form a confirmed booking?",
                   "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
                 },
@@ -384,7 +376,7 @@
             "hidden": false,
             "data": {
               "heading": "Tradition, drawn by hand",
-              "body": "We combine time-honoured motifs with a modern eye for placement and balance.\n\n- A design conversation before every booking\n- Fresh, carefully prepared paste\n- Punctual, prepared artists\n- Aftercare guidance for deep, lasting colour\n\n[Draft copy — artist biography and team details to be supplied by the client]",
+              "body": "We combine time-honoured motifs with a modern eye for placement and balance.",
               "quote": "Every curve tells a story, every detail holds meaning.",
               "image": "/media/575374ea-b034-4d85-995e-ac50d6a61ff7.webp",
               "imageAlt": "Artist applying detailed mehendi to a client's hand resting on a cushion",
@@ -500,14 +492,6 @@
               "heading": "Quick answers",
               "items": [
                 {
-                  "q": "How far in advance should I book?",
-                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
-                },
-                {
-                  "q": "Do you travel to venues and homes?",
-                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
-                },
-                {
                   "q": "Is submitting the form a confirmed booking?",
                   "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
                 }
@@ -559,14 +543,6 @@
             "data": {
               "heading": "Frequently asked questions",
               "items": [
-                {
-                  "q": "How far in advance should I book?",
-                  "a": "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]"
-                },
-                {
-                  "q": "Do you travel to venues and homes?",
-                  "a": "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]"
-                },
                 {
                   "q": "Is submitting the form a confirmed booking?",
                   "a": "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked."
@@ -854,7 +830,7 @@
             "hidden": false,
             "data": {
               "heading": "Pricing & booking",
-              "text": "Every celebration is different, so we quote after understanding what you need. There are no hidden extras once your quote is agreed. [Draft copy]",
+              "text": "Every celebration is different, so we quote after understanding what you need.",
               "image": "/media/7b1b8b69-2d6d-4c12-a70c-53b67b5f0e16.webp",
               "imageAlt": "Guests having mehendi applied at a ceremony",
               "video": "",
@@ -871,7 +847,7 @@
             "hidden": false,
             "data": {
               "heading": "What shapes your quote",
-              "body": "- Coverage: hands only, up to elbows, feet\n- Design complexity and personal motifs\n- Number of people and artists needed\n- Date, timing and travel to your venue\n\nFixed package prices will be added here once approved by the business.",
+              "body": "",
               "quote": "",
               "image": "/media/e4dd3352-5941-439e-b90b-cbc6b539a64d.webp",
               "imageAlt": "Artist's cone finishing a detailed mandala on a forearm",
@@ -1037,7 +1013,7 @@
             "hidden": false,
             "data": {
               "heading": "Not sure which style?",
-              "body": "- Bridal: maximum detail, personal motifs, full hands and feet\n- Arabic: bold florals and open space, quicker to apply\n- Traditional: dense mandalas and paisleys\n- Contemporary: minimal, geometric and modern placements",
+              "body": "",
               "quote": "",
               "image": "/media/a6d1bd97-586c-4550-a075-5c2a8fc2882a.webp",
               "imageAlt": "Backs of both hands with detailed bridal mehendi in lattice and floral patterns",
@@ -1121,7 +1097,7 @@
             "hidden": false,
             "data": {
               "heading": "Your story, in henna",
-              "body": "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.\n\n- Hidden initials and portrait motifs\n- Doli, baraat and wedding-story scenes\n- Matching designs for the bride's family\n\n[Draft copy — confirm inclusions with client]",
+              "body": "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.",
               "quote": "",
               "image": "/media/09063baf-3678-48b6-89a0-520b3ccc4350.webp",
               "imageAlt": "Forearm mehendi showing a bride and groom in a traditional wedding scene",
@@ -1241,10 +1217,6 @@
             "data": {
               "heading": "Questions brides ask",
               "items": [
-                {
-                  "q": "How long does bridal mehndi take?",
-                  "a": "It depends on coverage and detail. We will give you a time estimate with your quote. [Draft copy]"
-                },
                 {
                   "q": "Can you do mehndi for the family too?",
                   "a": "Yes — include the number of family members in your enquiry so we can plan artists and time."

@@ -45,8 +45,6 @@ const BOOKING_STEPS = [
 ];
 
 const GENERAL_FAQ = [
-  { q: "How far in advance should I book?", a: "For weddings, enquire as early as you can — peak wedding dates fill quickly. For parties and festivals, a week or two ahead is usually enough. [Draft copy — confirm with client]" },
-  { q: "Do you travel to venues and homes?", a: "Yes, we are based in Delhi and travel to homes and venues. Travel is discussed when we prepare your quote. [Draft copy — confirm service areas]" },
   { q: "Is submitting the form a confirmed booking?", a: "No. The form sends us an enquiry. We will contact you to discuss details and confirm availability before anything is booked." },
   { q: "How do I get the darkest colour?", a: "Keep the paste on for as long as you can, avoid water for the first several hours, and keep your hands warm. We share full aftercare tips on the day." },
 ];
@@ -99,7 +97,7 @@ const PAGES: SeedPage[] = [
       seo: { title: "About Us | Mehendi Lagwao", description: "Over ten years of henna artistry rooted in tradition and elevated through craft, based in Delhi.", noindex: false },
       sections: [
         sec("Hero", { eyebrow: "About us", heading: "The visionary behind every design", text: "Mehandi is more than a decorative art — it is emotion, culture, and celebration woven into intricate patterns.", image: art(5), imageAlt: PLACEHOLDER, ctaLabel: "Explore portfolio", ctaHref: "/portfolio", secondaryLabel: "", secondaryHref: "" }),
-        sec("TextImage", { eyebrow: "Our approach", heading: "Transforming tradition into elegance", body: "We combine time-honoured motifs with a modern eye for placement and balance.\n\n- A design conversation before every booking\n- Fresh, carefully prepared paste\n- Punctual, prepared artists\n- Aftercare guidance for deep, lasting colour\n\n[Draft copy — artist biography and team details to be supplied by the client]", quote: "Every curve tells a story, every detail holds meaning.", image: art(2), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
+        sec("TextImage", { eyebrow: "Our approach", heading: "Transforming tradition into elegance", body: "We combine time-honoured motifs with a modern eye for placement and balance.", quote: "Every curve tells a story, every detail holds meaning.", image: art(2), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
         sec("Stats", { items: [{ value: "10+", label: "Years of artistry" }, { value: "4", label: "Signature services" }, { value: "Delhi", label: "Studio base" }] }),
         sec("PortfolioGrid", { eyebrow: "Our work", heading: "A few favourites", intro: "", showFilters: "no", ctaLabel: "View all work", ctaHref: "/portfolio", items: PORTFOLIO.slice(0, 3) }),
         sec("CTA", { heading: "Let's design yours", text: "Share your date and ideas — we will respond within working hours.", ctaLabel: "Enquire now", ctaHref: "/contact" }),
@@ -127,7 +125,7 @@ const PAGES: SeedPage[] = [
       seo: { title: "Bridal Mehndi in Delhi | Mehendi Lagwao", description: "Detailed, personalised bridal mehndi for hands and feet in Delhi. Enquire with your wedding date and venue.", noindex: false },
       sections: [
         sec("Hero", { eyebrow: "Bridal Mehandi", heading: "Bridal mehndi, designed around your story", text: "Intricate, deeply personal designs for your hands and feet — with room for names, wedding motifs and the details you want to remember.", image: art(2), imageAlt: PLACEHOLDER, ctaLabel: "Check your date", ctaHref: "#enquire", secondaryLabel: "See bridal work", secondaryHref: "/portfolio" }),
-        sec("TextImage", { eyebrow: "Personalisation", heading: "Styles and customisation", body: "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.\n\n- Hidden initials and portrait motifs\n- Doli, baraat and wedding-story scenes\n- Matching designs for the bride's family\n\n[Draft copy — confirm inclusions with client]", quote: "", image: art(7), imageAlt: PLACEHOLDER, imageSide: "left", ctaLabel: "", ctaHref: "" }),
+        sec("TextImage", { eyebrow: "Personalisation", heading: "Styles and customisation", body: "Choose a traditional, Arabic-inspired or contemporary bridal look, or a blend.", quote: "", image: art(7), imageAlt: PLACEHOLDER, imageSide: "left", ctaLabel: "", ctaHref: "" }),
         sec("Steps", { eyebrow: "Bridal process", heading: "What to expect", items: [
           { title: "Consultation", text: "We discuss your outfit, rituals, coverage and favourite motifs." },
           { title: "Design & quote", text: "You receive a tailored quote based on coverage, family members and travel." },
@@ -136,7 +134,6 @@ const PAGES: SeedPage[] = [
         ] }),
         sec("PortfolioGrid", { eyebrow: "Bridal portfolio", heading: "Recent bridal work", intro: "", showFilters: "no", ctaLabel: "", ctaHref: "", items: PORTFOLIO.filter((p) => p.category === "Bridal") }),
         sec("FAQ", { eyebrow: "Bridal FAQ", heading: "Questions brides ask", items: [
-          { q: "How long does bridal mehndi take?", a: "It depends on coverage and detail. We will give you a time estimate with your quote. [Draft copy]" },
           { q: "Can you do mehndi for the family too?", a: "Yes — include the number of family members in your enquiry so we can plan artists and time." },
         ] }),
         { ...contactForm("Bridal Mehandi"), id: "enquire" },
@@ -194,8 +191,8 @@ const PAGES: SeedPage[] = [
     content: {
       seo: { title: "Pricing & Booking | Mehendi Lagwao", description: "How mehandi quotes work: what affects the price and how booking is confirmed.", noindex: false },
       sections: [
-        sec("Hero", { eyebrow: "Pricing & booking", heading: "Clear quotes, tailored to you", text: "Every celebration is different, so we quote after understanding what you need. There are no hidden extras once your quote is agreed. [Draft copy]", image: "", imageAlt: "", ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "", secondaryHref: "" }),
-        sec("TextImage", { eyebrow: "What affects the price", heading: "Quote factors", body: "- Coverage: hands only, up to elbows, feet\n- Design complexity and personal motifs\n- Number of people and artists needed\n- Date, timing and travel to your venue\n\nFixed package prices will be added here once approved by the business.", quote: "", image: art(9), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
+        sec("Hero", { eyebrow: "Pricing & booking", heading: "Clear quotes, tailored to you", text: "Every celebration is different, so we quote after understanding what you need.", image: "", imageAlt: "", ctaLabel: "Request a quote", ctaHref: "/contact", secondaryLabel: "", secondaryHref: "" }),
+        sec("TextImage", { eyebrow: "What affects the price", heading: "Quote factors", body: "- Coverage: hands only, up to elbows, feet\n- Design complexity and personal motifs\n- Number of people and artists needed\n- Date, timing and travel to your venue\n\n", quote: "", image: art(9), imageAlt: PLACEHOLDER, imageSide: "right", ctaLabel: "", ctaHref: "" }),
         sec("Steps", { eyebrow: "Booking", heading: "How booking works", items: BOOKING_STEPS }),
         sec("FAQ", { eyebrow: "Policies", heading: "Booking policies", items: [
           { q: "Is an advance required?", a: "[Pending client approval — advance and payment terms]" },
