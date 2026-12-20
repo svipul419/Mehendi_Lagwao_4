@@ -35,6 +35,9 @@ On each page, the number of slot films that played, by width (1440 / 820 / 390 p
 - `src/components/site/Clip.tsx` (new) renders `<video autoPlay muted loop playsInline preload poster>` with a WebM `<source>` first and an MP4 `<source>` second.
   - `preload="auto"` goes on the first slot film in page order, `preload="metadata"` on the rest. The page picks the first film in `Sections`, and each component passes it down as `eager`.
   - `poster` is the first frame of the same clip, encoded as WebP.
+  - The poster and the sources are attached only when the video comes within one screen of the viewport (an `IntersectionObserver`), as the photos' `loading="lazy"` did. Without this, `autoplay` made the browser fetch all 15 home-page films and posters at page load, and on a throttled 4G phone the hero's own film started about 1.3 s later (3.7 s against 2.4 s), showing its poster photo meanwhile. With it, the hero starts in about 2.2 s, the same as with the slot films blocked.
+  - Chrome did not always autoplay a video whose sources arrive late (the home story film at 1440 px stayed paused), so `Clip` calls `play()` on `canplay` if the video is still paused.
+- The round play badge on gallery tiles was removed, because those tiles now play on their own. The lightbox film has no controls either: it autoplays muted and looping, and closing the dialog stops it.
 - `src/components/site/clip.css` (new) gives each video the same box, `object-fit: cover`, `object-position`, aspect ratio and motion as the `<img>` it replaces in each slot.
   - Slots covered: `.panel`, `.sx-shot`, `.ti-media`, `.trio`/`.sheet-item`, `.kw-photo`, `.ws-disc`, `.band-photo`, `.contact-photo`.
   - The photos' CSS "lamplit grade" filter is not applied to the films, so their colour is not changed.
@@ -160,6 +163,8 @@ An earlier run with a 1 s wait flagged 5 films as "not advancing". All 5 were al
 - 20 kept gallery and story photos
 - the lightbox still, which only appears for kept photos
 
+**Follow-up (second pass):** after the lazy-loading change, the full check was run again; see "Second pass" below.
+
 The source grep finds `<img>` only in those same components. Each one is the fallback for an item without a film.
 
 ## Not verified
@@ -175,11 +180,11 @@ The source grep finds `<img>` only in those same components. Each one is the fal
   - The site's own code says nothing moves for those visitors, and WCAG 2.2.2 asks for a way to pause video that plays longer than 5 s. Only the hero has a pause button.
   - The brief said not to add a pause, so none was added.
   - Under reduced motion, ServiceStory and WordScene show only their first shot, but the hidden films still download and play.
-- **Weight.** The home page now loads 15 slot films (one with `preload=auto`, the rest metadata only) on top of the 3 hero films. Browsers fetch more of each film as it nears the viewport and plays.
+- **Weight.** The home page has 15 slot films on top of the 3 hero films. Each film and its poster load only when it nears the viewport, so the page's first load is no heavier than on `main`, but scrolling the whole page still downloads them all.
 - **Softness.** Most source clips are 720 px wide (two are 576 px). In full-width slots on a large screen (the `.sx-shot` chapter and the 1440 px closing band) they look softer than the photos did. No clip was upscaled.
 - **Colour.** The photos had a warm CSS grade and the films do not, so films and kept photos can sit side by side in slightly different tones.
 - **Larger existing encodes.** These client encodes were already over 4 MB on `main` and were not changed: `/media/new/` bridal-arm-sleeve (4.7 MB), palanquin-elephant-arm (6.3 / 5.8 MB), black-canvas-mandala (5.3 / 5.6 MB), hand-portrait-in-progress (5.8 MB).
-- **Lightbox.** The portfolio lightbox film is now muted and looping (it already had no sound track worth hearing), with controls kept.
+- **No pause control.** The slot films and the lightbox film have no play/pause control. Only the hero keeps its own pause button (hero code is untouched).
 
 ## Found, not fixed (outside this brief)
 
@@ -190,3 +195,35 @@ The source grep finds `<img>` only in those same components. Each one is the fal
 5. Six images are no longer shown but are still referenced by tracked `.taste-skill/*/report.json` files, so they were kept: `c13e398a`, `f673f0ff`, `5bf15ad4`, `575374ea`, `6ca109e8`, `789de465`.
 6. The repo has a top-level `media/new/` that duplicates `public/media/new/`.
 7. A stray `remotes/remote-main` ref is present locally.
+
+## Second pass (after review on localhost)
+
+Three issues were raised after the first push:
+
+1. The hero showed a photo instead of its film for a while, especially on mobile.
+2. The mobile view differed.
+3. Autoplaying tiles still had a play button.
+
+Findings:
+- **Hero.** The hero code was not changed, but the branch slowed the hero down. With `autoplay`, all 15 slot films and their posters started downloading at page load. On a throttled 4G phone, the hero film started 1.3 s later, and its poster photo (the bride in red) showed in the meantime.
+  - Inner pages (`/about`, `/services` and the rest) have a still-photo hero on `main` too. They were left as they are under the "don't touch the hero" rule.
+- **Mobile.** Every slot film has the same size and visibility at 390 px as at 1440 px. The mobile difference came from the hero delay above, which is worse on a slower phone connection.
+- **Play button.** The tile play badge was left over from when tiles opened a film on click.
+
+Fixes (`Clip.tsx`, `Portfolio.tsx`; hero files untouched):
+- Each slot film's poster and sources load only when it nears the viewport.
+- `play()` is called on `canplay` if a film is still paused.
+- The tile play badge and the lightbox controls were removed.
+
+Results:
+
+| Check | Result |
+|---|---|
+| `npx tsc --noEmit` | exit 0 |
+| `npx eslint src scripts next.config.ts` | exit 0 |
+| `npm test` | 15 pass, 0 fail |
+| `NEXT_PUBLIC_STATIC_SITE=1 npm run build` | exit 0 |
+| Hero start on throttled 4G (390 px, Android UA, cache off), 2 runs each | branch 2136 / 2258 ms; with slot films blocked, like `main`, 2212 / 2179 ms |
+| Slot-film and poster bytes before scrolling | 0 MB (was 1.5 MB) |
+| Full browser check, 12 pages × 1440/820/390 | 150 videos: all playing, muted and advancing; 0 console errors; 0 failed requests; no overflow |
+| Hero/loader `git diff origin/main` | empty; `Sections.tsx` Hero case identical |

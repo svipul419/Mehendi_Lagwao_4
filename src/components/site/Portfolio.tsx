@@ -13,10 +13,6 @@ const SERVICE_FOR: Record<string, string> = {
   Contemporary: "Contemporary Art",
 };
 
-const PlayIcon = () => (
-  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z" /></svg>
-);
-
 // Exit animations for top-layer elements need `overlay` + discrete `display` transitions (Chromium only today).
 // Elsewhere, mark the dialog as closing, let the CSS transition finish, then close it.
 function supportsTopLayerExit() {
@@ -63,7 +59,6 @@ export default function Portfolio({ items, variant, eager = false }: { items: De
       {d.video
         ? <span className="ph"><Clip src={d.video} poster={d.image} label={d.alt} eager={eager && n === firstClip} width={640} height={800} /></span>
         : d.image && <span className="ph"><img src={d.image} {...srcSet(d.image, sizes)} alt={d.alt} loading="lazy" width={640} height={800} /></span>}
-      {d.video && <span className="play"><PlayIcon /></span>}
       <span className="cap">{d.title}<small>{d.category}{d.video ? ", film" : ""}</small></span>
     </button>
   );
@@ -102,7 +97,7 @@ export default function Portfolio({ items, variant, eager = false }: { items: De
         {active && (
           <div className="lb">
             {active.video ? (
-              <video poster={active.image || undefined} controls autoPlay muted loop playsInline aria-label={active.alt} preload="metadata">
+              <video poster={active.image || undefined} autoPlay muted loop playsInline aria-label={active.alt} preload="metadata">
                 {/* WebM where the browser supports it, MP4 otherwise (only the new clips and the photo-slot films ship a WebM) */}
                 {webmFor(active.video) && <source src={webmFor(active.video)} type="video/webm" />}
                 <source src={active.video} type="video/mp4" />

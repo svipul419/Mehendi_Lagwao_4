@@ -186,7 +186,7 @@ No photographs (text only).
 | Header logo | Header.tsx | /brand/monogram.png | ML monogram | Kept: logo/icon |
 | Footer logo | Footer.tsx | /brand/monogram.png | ML monogram | Kept: logo/icon |
 | Favicon | app/icon.png | /icon.png | Monogram icon | Kept: logo/icon |
-| Lightbox still | Portfolio.tsx dialog | the item's photo | Enlarged view of a kept gallery photo (opens on click) | Kept: follows the kept tile; film items open the film (now muted, looping) |
+| Lightbox still | Portfolio.tsx dialog | the item's photo | Enlarged view of a kept gallery photo (opens on click) | Kept: follows the kept tile; film items open the film (now muted, looping, no controls) |
 
 No CSS `background-image` photographs exist on public pages (checked in the browser, 0 on every page).
 
